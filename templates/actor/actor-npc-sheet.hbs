@@ -7,14 +7,22 @@
       <h1 class="charname">
         <input name="name" type="text" value="{{actor.name}}" placeholder="Nome do NPC" />
       </h1>
-      <div class="grid grid-2col">
+      <div class="grid grid-4col">
         <div class="resource flex-group-center">
           <label class="resource-label">Tipo</label>
-          <input type="text" name="system.details.tipo" value="{{system.details.tipo}}" placeholder="Ex.: Fera, Morto-vivo" />
+          <input type="text" name="system.details.tipo" value="{{system.details.tipo}}" placeholder="Ex.: Besta (Mamífero)" />
         </div>
         <div class="resource flex-group-center">
-          <label class="resource-label">Nível</label>
+          <label class="resource-label">Tamanho</label>
+          <input type="text" name="system.details.tamanho" value="{{system.details.tamanho}}" placeholder="Ex.: Médio" />
+        </div>
+        <div class="resource flex-group-center">
+          <label class="resource-label">Ameaça</label>
           <input type="number" name="system.details.nivel" value="{{system.details.nivel}}" data-dtype="Number" />
+        </div>
+        <div class="resource flex-group-center">
+          <label class="resource-label">RD</label>
+          <input type="number" name="system.details.rd" value="{{system.details.rd}}" data-dtype="Number" title="Redução de Dano" />
         </div>
       </div>
     </div>
@@ -84,14 +92,18 @@
       <hr />
 
       {{!-- Sub-atributos derivados --}}
-      <section class="grid grid-2col">
+      <section class="grid grid-3col">
         <div class="flex-group-center">
           <label class="resource-label">Iniciativa</label>
-          <span class="resource-value">{{system.subattributes.iniciativa.value}}</span>
+          <span class="resource-value">{{#if system.subattributes.iniciativa.texto}}{{system.subattributes.iniciativa.texto}}{{else}}{{system.subattributes.iniciativa.value}}{{/if}}</span>
         </div>
         <div class="flex-group-center">
           <label class="resource-label">Deslocamento</label>
-          <span class="resource-value">{{system.subattributes.deslocamento.value}}</span>
+          <span class="resource-value">{{system.subattributes.deslocamento.value}}m</span>
+        </div>
+        <div class="flex-group-center">
+          <label class="resource-label">Corrida</label>
+          <span class="resource-value">{{system.subattributes.corrida.value}}m</span>
         </div>
       </section>
 
@@ -105,7 +117,7 @@
           <input type="number" name="system.defesasBonus.bloqueio" value="{{system.defesasBonus.bloqueio}}" data-dtype="Number" title="Bônus/penalidade manual" style="width:48px;" />
         </div>
         <div class="flex-group-center">
-          <label class="resource-label">Esquiva</label>
+          <label class="resource-label">Esquiva{{#if system.details.esquivaVoo}} (Voo: {{system.details.esquivaVoo}}){{/if}}</label>
           <span class="resource-value">{{system.defesas.esquiva.value}}</span>
           <input type="number" name="system.defesasBonus.esquiva" value="{{system.defesasBonus.esquiva}}" data-dtype="Number" title="Bônus/penalidade manual" style="width:48px;" />
         </div>
@@ -142,8 +154,16 @@
 
       <hr />
 
+      {{#if (or system.details.habitat system.details.espolio system.details.fonte)}}
+      <section class="grid grid-3col" style="margin-bottom:8px; font-size:0.85em;">
+        {{#if system.details.habitat}}<div><strong>Habitat:</strong> {{system.details.habitat}}</div>{{/if}}
+        {{#if system.details.espolio}}<div><strong>Espólio:</strong> {{system.details.espolio}}</div>{{/if}}
+        {{#if system.details.fonte}}<div><strong>Fonte:</strong> {{system.details.fonte}}</div>{{/if}}
+      </section>
+      {{/if}}
+
       <h3>Descrição</h3>
-      <textarea name="system.details.descricao" rows="3" placeholder="Notas do mestre / descrição">{{system.details.descricao}}</textarea>
+      <textarea name="system.details.descricao" rows="4" placeholder="Notas do mestre / descrição">{{system.details.descricao}}</textarea>
     </div>
 
     {{!-- Habilidades --}}

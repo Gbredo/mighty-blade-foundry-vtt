@@ -1,0 +1,189 @@
+{
+  "_id": "acc8121bbc55944a",
+  "name": "Besouro-Elefante",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/ant-strength-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 14
+      },
+      "agilidade": {
+        "value": 1
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 1
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 200,
+        "max": 200
+      },
+      "mana": {
+        "value": 100,
+        "max": 100
+      }
+    },
+    "details": {
+      "tipo": "Besta (Insectoide)",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 3,
+      "esquivaVoo": 0,
+      "habitat": "Floresta e Savana",
+      "espolio": "Carapaça de Quitina, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 28",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 3"
+      ],
+      "descricao": "Criatura do tipo Besta (Insectóide), nativa de Floresta e Savana. Classificada como Ameaça 0.*\nPropriedades: RD 3",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 4,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 1.5,
+      "corrida": 6,
+      "iniciativa": "2d6 +1"
+    },
+    "biography": "<p>Criatura do tipo Besta (Insectóide), nativa de Floresta e Savana. Classificada como Ameaça 0.*<br>Propriedades: RD 3</p>"
+  },
+  "prototypeToken": {
+    "name": "Besouro-Elefante",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/invertebrates/ant-strength-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "529b7ae04ddeba70",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 28",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!acc8121bbc55944a.529b7ae04ddeba70"
+    },
+    {
+      "_id": "c47d753766e9dcb4",
+      "name": "Miriápode",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 28",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui seis ou mais membros locomotores. Você não pode ser derrubado, arrastado ou ter a sua movimentação negada por qualquer criatura com menos do que o dobro do seu peso. Efeitos mágicos que o derrubem, arrastem ou neguem sua movimentação funcionam normalmente. Além disso, você é capaz de escalar qualquer superfície (incluindo tetos) com a sua velocidade normal. Finalmente, se você for derrubado de alguma forma, você pode se levantar como uma ação livre durante o seu turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "miriapode"
+        }
+      },
+      "_key": "!actors.items!acc8121bbc55944a.c47d753766e9dcb4"
+    },
+    {
+      "_id": "1a71a005e7c6d3cf",
+      "name": "Paquiderme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 28",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Paquiderme</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "paquiderme"
+        }
+      },
+      "_key": "!actors.items!acc8121bbc55944a.1a71a005e7c6d3cf"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "besouro-elefante",
+      "siteId": "besouro-elefante",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!acc8121bbc55944a"
+}

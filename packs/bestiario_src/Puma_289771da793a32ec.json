@@ -1,0 +1,424 @@
+{
+  "_id": "289771da793a32ec",
+  "name": "Puma",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Montanha",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 116",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Montanha. Classificada como Ameaça 1.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Montanha. Classificada como Ameaça 1.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Puma",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "d7a61284e43bf329",
+      "name": "Garra",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "6",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garra:</strong> Dano 6. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "puma-atk-garra-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.d7a61284e43bf329"
+    },
+    {
+      "_id": "b5e829f835c4b5ae",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 8. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "puma-atk-mordida-2",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.b5e829f835c4b5ae"
+    },
+    {
+      "_id": "682c56ebbc35871a",
+      "name": "Ataque Simultâneo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 20,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Combate em Grupo",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você está acostumado a lutar em grupo e sabe como abrir a guarda de um adversário para que seus aliados possam atingi-lo. Faça um ataque corporal contra um oponente. Se acertar, todos aliados que estiverem adjacentes ao mesmo oponente poderão fazer um ataque corporal normal contra ele imediatamente.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-simultaneo"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.682c56ebbc35871a"
+    },
+    {
+      "_id": "bcf44f236822d9ce",
+      "name": "Combate em Grupo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você ganha +1 nos testes de ataques corporais para cada aliado que esteja em combate corporal com o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-em-grupo"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.bcf44f236822d9ce"
+    },
+    {
+      "_id": "e7344a309ee007ae",
+      "name": "Dilacerar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 5,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Dilacerar</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "dilacerar"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.e7344a309ee007ae"
+    },
+    {
+      "_id": "ebbdb496c2b2c2df",
+      "name": "Furtivo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é particularmente discreto quando quer. Você pode rolar +1d6 quando fizer testes para se mover em silêncio, se esconder, camuflar, ou usar disfarces.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furtivo"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.ebbdb496c2b2c2df"
+    },
+    {
+      "_id": "e78cf2f0f8248a4c",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.e78cf2f0f8248a4c"
+    },
+    {
+      "_id": "e212e362162db0eb",
+      "name": "Mordida Poderosa",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "mordida",
+            "dano": "Forca+4",
+            "tipoDano": "Corte"
+          }
+        ],
+        "description": "<p>Você pode usar seus dentes para fazer um ataque desarmado. O dano da sua mordida é igual a Força +4/Corte.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-poderosa"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.e212e362162db0eb"
+    },
+    {
+      "_id": "0ed0483bc4ed9073",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.0ed0483bc4ed9073"
+    },
+    {
+      "_id": "511700f447be9492",
+      "name": "Sentidos Apurados",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Exceto Mahoks",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 116",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui sentidos treinados e extremamente apurados e aprendeu a confiar instintivamente no que eles captam. Você recebe +2 em todos os testes para perceber, procurar, observar, ouvir ou usar seus cinco sentidos e também em testes de Iniciativa.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Raças: Todas exceto Mahoks.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "sentidos-apurados"
+        }
+      },
+      "_key": "!actors.items!289771da793a32ec.511700f447be9492"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "puma",
+      "siteId": "puma",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!289771da793a32ec"
+}

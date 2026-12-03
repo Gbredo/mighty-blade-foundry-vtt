@@ -1,0 +1,280 @@
+{
+  "_id": "cdf0b0f43bb67282",
+  "name": "Elemental do Fogo Pequeno",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Elemental (Mamífero)",
+      "categoria": "Elemental",
+      "subcategoria": "Mamifero",
+      "tamanho": "Pequeno",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Planos Ígneos e Forjas Vulcânicas",
+      "espolio": "Cinzas Primordiais, Essência Ígnea Menor",
+      "fonte": "Codex Extra de Criaturas, pág. 5",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Espírito vivo do fogo elemental conjurado para inflamar estruturas e incinerar intrusos.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -6,
+      "esquiva": 1,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Espírito vivo do fogo elemental conjurado para inflamar estruturas e incinerar intrusos.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Elemental do Fogo Pequeno",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "feb74cf554e63a77",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "2",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 2. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elemental-do-fogo-pequeno-atk-soco-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.feb74cf554e63a77"
+    },
+    {
+      "_id": "5890be74b4bdf859",
+      "name": "Aura Flamejante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Aura Flamejante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aura-flamejante"
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.5890be74b4bdf859"
+    },
+    {
+      "_id": "65af71700e40babf",
+      "name": "Imunidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.65af71700e40babf"
+    },
+    {
+      "_id": "1b5cab4809471980",
+      "name": "Língua de Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Língua de Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "lingua-de-fogo"
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.1b5cab4809471980"
+    },
+    {
+      "_id": "0afdaee4861eb6db",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.0afdaee4861eb6db"
+    },
+    {
+      "_id": "b361d0facc7b2396",
+      "name": "Vulnerabilidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!cdf0b0f43bb67282.b361d0facc7b2396"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elemental-do-fogo-pequeno",
+      "siteId": "elemental-do-fogo-pequeno",
+      "categoria": "Elemental",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!cdf0b0f43bb67282"
+}

@@ -1,0 +1,320 @@
+{
+  "_id": "bf36599983540ee7",
+  "name": "Siba",
+  "type": "npc",
+  "img": "icons/creatures/tentacles/tentacle-earth-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 30,
+        "max": 30
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Verme)",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "tamanho": "Miúdo",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 17,
+      "habitat": "Floresta",
+      "espolio": "Carne Comestível, Glândula de Veneno, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 124",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Criatura do tipo Besta (Verme), nativa de Floresta. Classificada como Ameaça 0.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 5,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>Criatura do tipo Besta (Verme), nativa de Floresta. Classificada como Ameaça 0.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Siba",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/tentacles/tentacle-earth-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "50a8d90617e0c4ba",
+      "name": "Tentáculo",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "2",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Tentáculo:</strong> Dano 2. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "siba-atk-tentaculo-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.50a8d90617e0c4ba"
+    },
+    {
+      "_id": "4d7a74f52983c89b",
+      "name": "Asas Rápidas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Asas Rápidas</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-rapidas"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.4d7a74f52983c89b"
+    },
+    {
+      "_id": "ef8e15e0c1b32b2c",
+      "name": "Ataque Venenoso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Venenoso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-venenoso"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.ef8e15e0c1b32b2c"
+    },
+    {
+      "_id": "6bea52c470e4e8e6",
+      "name": "Caleidoscópico",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Caleidoscópico</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "caleidoscopico"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.6bea52c470e4e8e6"
+    },
+    {
+      "_id": "c9b522ca1c7286f3",
+      "name": "Camaleão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Camaleão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "camaleao"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.c9b522ca1c7286f3"
+    },
+    {
+      "_id": "0abf87deded194ad",
+      "name": "Dançarino do Ar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Agilidade 5",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "esquiva",
+            "valor": 2
+          }
+        ],
+        "description": "<p>Você praticou voo com um entusiasmo incomum e aperfeiçoou enormemente suas perícias aéreas. Enquanto estiver voando, você recebe um bônus de +2 em testes de acrobacia, tentativas de realizar um Encontrão, testes de movimento e qualquer outra manobra aérea. Este bônus também estende-se à sua Defesa (este é considerado um bônus de Esquiva).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "dancarino-do-ar"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.0abf87deded194ad"
+    },
+    {
+      "_id": "9fc9eaf99051e023",
+      "name": "Placas Quitinosas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 124",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Placas Quitinosas</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "placas-quitinosas"
+        }
+      },
+      "_key": "!actors.items!bf36599983540ee7.9fc9eaf99051e023"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "siba",
+      "siteId": "siba",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!bf36599983540ee7"
+}

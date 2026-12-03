@@ -1,0 +1,495 @@
+{
+  "_id": "0694da0a7e5e5431",
+  "name": "Dentes-de-Adaga",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 57",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Dentes-de-Adaga",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "28181b4a8153c341",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "9",
+        "tipoDano": [
+          "Corte",
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 9. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "dentes-de-adaga-atk-mordida-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.28181b4a8153c341"
+    },
+    {
+      "_id": "4e3e68a87d632d02",
+      "name": "Garras",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garras:</strong> Dano 4. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "dentes-de-adaga-atk-garras-2",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.4e3e68a87d632d02"
+    },
+    {
+      "_id": "d910dd4e70b35ca8",
+      "name": "Combate em Grupo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você ganha +1 nos testes de ataques corporais para cada aliado que esteja em combate corporal com o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-em-grupo"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.d910dd4e70b35ca8"
+    },
+    {
+      "_id": "3fbc0cf70482986c",
+      "name": "Dilacerar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 5,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Dilacerar</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "dilacerar"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.3fbc0cf70482986c"
+    },
+    {
+      "_id": "d148bba1e38c0ad9",
+      "name": "Furtivo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é particularmente discreto quando quer. Você pode rolar +1d6 quando fizer testes para se mover em silêncio, se esconder, camuflar, ou usar disfarces.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furtivo"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.d148bba1e38c0ad9"
+    },
+    {
+      "_id": "2d618fbe1520c62b",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.2d618fbe1520c62b"
+    },
+    {
+      "_id": "63965aa36563fb65",
+      "name": "Mordida Poderosa",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "mordida",
+            "dano": "Forca+4",
+            "tipoDano": "Corte"
+          }
+        ],
+        "description": "<p>Você pode usar seus dentes para fazer um ataque desarmado. O dano da sua mordida é igual a Força +4/Corte.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-poderosa"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.63965aa36563fb65"
+    },
+    {
+      "_id": "2cffe59821fa63be",
+      "name": "Marfim",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um par (ou mais de um par) de presas extremamente agudas que permitem que seus ataques com suas presas causem dano por Perfuração ao invés de Corte ou Contusão (dependendo do tipo de dano normal do ataque) à sua escolha, além de causarem +3 de dano.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "marfim"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.2cffe59821fa63be"
+    },
+    {
+      "_id": "b9b3f92d9def418e",
+      "name": "Patas Fortes",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "testes de corrida, salto e para evitar quedas"
+          }
+        ],
+        "description": "<p>Você possui pernas mais fortes do que a maioria dos membros da sua raça. Você pode rolar +1d6 quando fizer testes de corrida, salto, evitar quedas, etc. Além disso, o dano dos seus ataques com cascos é aumentado em +2.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "patas-fortes"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.b9b3f92d9def418e"
+    },
+    {
+      "_id": "0a760832029f9beb",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.0a760832029f9beb"
+    },
+    {
+      "_id": "7a9f91fb2851dfac",
+      "name": "Resistência ao Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência ao Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-ao-frio"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.7a9f91fb2851dfac"
+    },
+    {
+      "_id": "8b1f2dde589ade95",
+      "name": "Visão Noturna",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Visão Noturna</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "visao-noturna"
+        }
+      },
+      "_key": "!actors.items!0694da0a7e5e5431.8b1f2dde589ade95"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "dentes-de-adaga",
+      "siteId": "dentes-de-adaga",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!0694da0a7e5e5431"
+}

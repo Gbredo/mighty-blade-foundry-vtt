@@ -1,0 +1,248 @@
+{
+  "_id": "f38b2d91c20dc151",
+  "name": "Espectro Perdido",
+  "type": "npc",
+  "img": "icons/svg/bones.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 0
+      },
+      "vontade": {
+        "value": 0
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 10,
+        "max": 10
+      },
+      "mana": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "details": {
+      "tipo": "Morto-Vivo (Espectro)",
+      "categoria": "MortoVivo",
+      "subcategoria": "Espectro",
+      "tamanho": "Médio",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Catacumbas, Campos de Batalha Antigos e Ruínas",
+      "espolio": "Ectoplasma Puro, Essência Espectral",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 69",
+      "origem": "adaptado-2e",
+      "propriedades": [],
+      "descricao": "Alma torturada que se recusa a seguir para o além, drenando a força vital dos viajantes incautos.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 8
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>Alma torturada que se recusa a seguir para o além, drenando a força vital dos viajantes incautos.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Espectro Perdido",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/bones.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "42cd41addbe35187",
+      "name": "Garras",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "10",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garras:</strong> Dano 10. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "espectro-perdido-atk-garras-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!f38b2d91c20dc151.42cd41addbe35187"
+    },
+    {
+      "_id": "d5450b858b8ca3df",
+      "name": "Incorpóreo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Incorpóreo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "incorporeo"
+        }
+      },
+      "_key": "!actors.items!f38b2d91c20dc151.d5450b858b8ca3df"
+    },
+    {
+      "_id": "58b17921e244b902",
+      "name": "Toque Gelado",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Toque Gelado</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "toque-gelado"
+        }
+      },
+      "_key": "!actors.items!f38b2d91c20dc151.58b17921e244b902"
+    },
+    {
+      "_id": "466eb9358433e2f2",
+      "name": "Voo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Voo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "voo"
+        }
+      },
+      "_key": "!actors.items!f38b2d91c20dc151.466eb9358433e2f2"
+    },
+    {
+      "_id": "75c4fb7a42acc22e",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!f38b2d91c20dc151.75c4fb7a42acc22e"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "espectro-perdido",
+      "siteId": "espectro-perdido",
+      "categoria": "MortoVivo",
+      "subcategoria": "Espectro",
+      "ameaca": 2,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!f38b2d91c20dc151"
+}

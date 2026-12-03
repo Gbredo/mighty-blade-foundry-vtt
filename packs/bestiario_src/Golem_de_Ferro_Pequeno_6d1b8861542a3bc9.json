@@ -1,0 +1,157 @@
+{
+  "_id": "6d1b8861542a3bc9",
+  "name": "Golem de Ferro Pequeno",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 1
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "details": {
+      "tipo": "Constructo (Mamífero)",
+      "categoria": "Constructo",
+      "subcategoria": "Mamifero",
+      "tamanho": "Pequeno",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Masmorras, Laboratórios e Templos",
+      "espolio": "Lingotes de Ferro Rúnico, Núcleo de Energia",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 60",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Autômato metálico forjado por artífices para patrulhar oficinas e criptas sem nunca dormir ou se alimentar.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -7,
+      "esquiva": 5,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Autômato metálico forjado por artífices para patrulhar oficinas e criptas sem nunca dormir ou se alimentar.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Golem de Ferro Pequeno",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/construct-gargoyle-stone-gray.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "941721b57c9d2702",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 60",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!6d1b8861542a3bc9.941721b57c9d2702"
+    },
+    {
+      "_id": "e73232a569eed46e",
+      "name": "Corpo Mineral",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 60",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Corpo Mineral</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corpo-mineral"
+        }
+      },
+      "_key": "!actors.items!6d1b8861542a3bc9.e73232a569eed46e"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "golem-de-ferro-pequeno",
+      "siteId": "golem-de-ferro-pequeno",
+      "categoria": "Constructo",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!6d1b8861542a3bc9"
+}

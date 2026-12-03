@@ -1,0 +1,260 @@
+{
+  "_id": "38c8885eaf71c41f",
+  "name": "Morcego-Dragão Adulto",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 8
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 50,
+        "max": 50
+      },
+      "mana": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 105",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 2.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 12,
+      "corrida": 48,
+      "iniciativa": "2d6 +8"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 2.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Morcego-Dragão Adulto",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "5d583552774cf316",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "20",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 20. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "morcego-dragao-adulto-atk-mordida-1",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!38c8885eaf71c41f.5d583552774cf316"
+    },
+    {
+      "_id": "d3396a45470b974e",
+      "name": "Asas Pesadas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Asas) para Draganos",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 105",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "voo",
+            "velocidade": "dobro"
+          }
+        ],
+        "description": "<p>Você possui grandes asas e pode voar, precisando de um espaço igual à sua envergadura para pegar impulso antes de alçar voo. Quando estiver voando, você não pode parar no ar (mas pode planar) e seu deslocamento é o dobro de seu deslocamento normal.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: O dano de qualquer manobra de Encontrão usada em voo é duplicado (mas o dano da arma que você usar no Encontrão não é alterado, nem quaisquer outros possíveis efeitos do Encontrão).</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-pesadas"
+        }
+      },
+      "_key": "!actors.items!38c8885eaf71c41f.d3396a45470b974e"
+    },
+    {
+      "_id": "6e0b3f7b7a6aa5e8",
+      "name": "Golpe Devastador 1",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 30,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Nocautear",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 105",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode fazer um ataque corporal que causa o dobro de dano, e se acertar, o alvo precisa vencer um confronto de Força (adicione a FN da arma que estiver usando no seu teste) contra você ou ficará Paralisado por um turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golpe-devastador-1"
+        }
+      },
+      "_key": "!actors.items!38c8885eaf71c41f.6e0b3f7b7a6aa5e8"
+    },
+    {
+      "_id": "d7693609b182889f",
+      "name": "Mordida Congelante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 105",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mordida Congelante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-congelante"
+        }
+      },
+      "_key": "!actors.items!38c8885eaf71c41f.d7693609b182889f"
+    },
+    {
+      "_id": "096ed3bcea0adf63",
+      "name": "Mordida Poderosa",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 105",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "mordida",
+            "dano": "Forca+4",
+            "tipoDano": "Corte"
+          }
+        ],
+        "description": "<p>Você pode usar seus dentes para fazer um ataque desarmado. O dano da sua mordida é igual a Força +4/Corte.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-poderosa"
+        }
+      },
+      "_key": "!actors.items!38c8885eaf71c41f.096ed3bcea0adf63"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "morcego-dragao-adulto",
+      "siteId": "morcego-dragao-adulto",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 2,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!38c8885eaf71c41f"
+}

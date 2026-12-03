@@ -1,0 +1,201 @@
+{
+  "_id": "4b6811901ca65f96",
+  "name": "Halfling Ladrão",
+  "type": "npc",
+  "img": "icons/svg/cowled.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 30,
+        "max": 30
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Humanoide (Mamífero)",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "tamanho": "Pequeno",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Cidades, Portos e Estradas",
+      "espolio": "Kit de Arrombamento, Adaga, Bolsa com Moedas",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 57",
+      "origem": "adaptado-2e",
+      "propriedades": [],
+      "descricao": "Salteador urbano astuto do povo Metadílio/Halfling que atua nos becos e tavernas de Tebryn.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -6,
+      "esquiva": 0,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>Salteador urbano astuto do povo Metadílio/Halfling que atua nos becos e tavernas de Tebryn.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Halfling Ladrão",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/cowled.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "a5166d157ef8987e",
+      "name": "Golpes Rápidos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 20,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode fazer 2 ataques corporais com uma arma que esteja empunhando com apenas 1 mão ou com um de seus ataques desarmados.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golpes-rapidos"
+        }
+      },
+      "_key": "!actors.items!4b6811901ca65f96.a5166d157ef8987e"
+    },
+    {
+      "_id": "dc2bcd894bfa9827",
+      "name": "Armadilhas 2",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Armadilhas 2</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "armadilhas-2"
+        }
+      },
+      "_key": "!actors.items!4b6811901ca65f96.dc2bcd894bfa9827"
+    },
+    {
+      "_id": "cc290f251919d969",
+      "name": "Tamanho Pequeno",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 57",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "Furtividade"
+          },
+          {
+            "tipo": "defesaBase",
+            "valor": 6
+          },
+          {
+            "tipo": "restricaoArma",
+            "condicao": "Armas com FN 5 ou mais exigem duas mãos"
+          }
+        ],
+        "description": "<p>Você tem uma estatura baixa, o que torna difícil lhe atingir ou detectar. Você pode rolar +1d6 quando fizer testes de Furtividade. Além disso, seu bônus automático de Defesa é 6 ao invés de 5. No entanto, para você armas corporais que requerem duas mãos são grandes demais para serem usadas com eficiência, e você precisa de ambas as mãos para usar qualquer arma com FN 5 ou mais.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "tamanho-pequeno"
+        }
+      },
+      "_key": "!actors.items!4b6811901ca65f96.cc290f251919d969"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "halfling-ladrao",
+      "siteId": "halfling-ladrao",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!4b6811901ca65f96"
+}

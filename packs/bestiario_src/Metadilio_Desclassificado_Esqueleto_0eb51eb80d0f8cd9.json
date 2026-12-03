@@ -1,0 +1,355 @@
+{
+  "_id": "0eb51eb80d0f8cd9",
+  "name": "Metadílio Desclassificado Esqueleto",
+  "type": "npc",
+  "img": "icons/svg/bones.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 1
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "details": {
+      "tipo": "Morto-Vivo (Esqueleto)",
+      "categoria": "MortoVivo",
+      "subcategoria": "Esqueleto",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 17",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 1,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Metadílio Desclassificado Esqueleto",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/bones.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "8fd8344dd3aa6597",
+      "name": "Clava",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "7",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Clava:</strong> Dano 7. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "metadilio-desclassificado-esqueleto-atk-clava-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.8fd8344dd3aa6597"
+    },
+    {
+      "_id": "44b6cd7115766db2",
+      "name": "Arco Simples",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "5",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "Dist. média",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Arco Simples:</strong> Dano 5. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "metadilio-desclassificado-esqueleto-atk-arco-simples-2",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.44b6cd7115766db2"
+    },
+    {
+      "_id": "57fdd331d034fbdb",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.57fdd331d034fbdb"
+    },
+    {
+      "_id": "b358005f18007d96",
+      "name": "Imunidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.b358005f18007d96"
+    },
+    {
+      "_id": "74ffbabbd4c4bcdc",
+      "name": "Resistência a Corte",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Corte</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-corte"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.74ffbabbd4c4bcdc"
+    },
+    {
+      "_id": "4afe90dd15b9f3fa",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.4afe90dd15b9f3fa"
+    },
+    {
+      "_id": "1c4e6e064f61a022",
+      "name": "Tamanho Pequeno",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "Furtividade"
+          },
+          {
+            "tipo": "defesaBase",
+            "valor": 6
+          },
+          {
+            "tipo": "restricaoArma",
+            "condicao": "Armas com FN 5 ou mais exigem duas mãos"
+          }
+        ],
+        "description": "<p>Você tem uma estatura baixa, o que torna difícil lhe atingir ou detectar. Você pode rolar +1d6 quando fizer testes de Furtividade. Além disso, seu bônus automático de Defesa é 6 ao invés de 5. No entanto, para você armas corporais que requerem duas mãos são grandes demais para serem usadas com eficiência, e você precisa de ambas as mãos para usar qualquer arma com FN 5 ou mais.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "tamanho-pequeno"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.1c4e6e064f61a022"
+    },
+    {
+      "_id": "58a3360113220261",
+      "name": "Vulnerabilidade a Contusão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Contusão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-contusao"
+        }
+      },
+      "_key": "!actors.items!0eb51eb80d0f8cd9.58a3360113220261"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "metadilio-desclassificado-esqueleto",
+      "siteId": "metadilio-desclassificado-esqueleto",
+      "categoria": "MortoVivo",
+      "subcategoria": "Esqueleto",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!0eb51eb80d0f8cd9"
+}

@@ -1,0 +1,292 @@
+{
+  "_id": "d72b1b65b2479bda",
+  "name": "Salamandra",
+  "type": "npc",
+  "img": "icons/creatures/amphibians/bullfrog-glass-teal.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 45,
+        "max": 45
+      }
+    },
+    "details": {
+      "tipo": "Besta (Anfíbio)",
+      "categoria": "Besta",
+      "subcategoria": "Anfibio",
+      "tamanho": "Miúdo",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Fontes de águas termais e rios vulcânicos",
+      "espolio": "Carne de Peixe, Óleo Natural",
+      "fonte": "Codex Monstrorum, pág. 25",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Anfíbio), nativa de Fontes de águas termais e rios vulcânicos. Classificada como Ameaça 0.*\nTemperamento: Covarde\nDieta: Carnívora\nOrganização: Solitária (Ameaça 0)",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 3,
+      "determinacao": -2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Anfíbio), nativa de Fontes de águas termais e rios vulcânicos. Classificada como Ameaça 0.*<br>Temperamento: Covarde<br>Dieta: Carnívora<br>Organização: Solitária (Ameaça 0)</p>"
+  },
+  "prototypeToken": {
+    "name": "Salamandra",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/amphibians/bullfrog-glass-teal.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "acfdfae35ad1353a",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "1",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 1. Teste de Ataque com +2.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "salamandra-atk-mordida-1",
+          "bonusAtaque": 2,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.acfdfae35ad1353a"
+    },
+    {
+      "_id": "5185cff9a4b6598e",
+      "name": "Anfíbio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Barbatanas) para Draganos",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 25",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "resistir a venenos, doenças e exaustão"
+          }
+        ],
+        "description": "<p>Seu organismo é adaptado tanto para ambientes secos quanto subaquáticos. Você consegue respirar e se movimentar tanto sob quanto sobre a água sem penalidades ou risco de afogamento.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "anfibio"
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.5185cff9a4b6598e"
+    },
+    {
+      "_id": "547a68568e9082b8",
+      "name": "Membrana Nictitante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Olhos Dracônicos)",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 25",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de Percepção que envolvam a visão"
+          }
+        ],
+        "description": "<p>Seus olhos possuem uma segunda pálpebra que serve para manter seus olhos limpos e ampliar a visão. Você consegue enxergar normalmente no escuro e não é afetado por efeitos não mágicos que restrinjam a visão – como água lamacenta, fumaça, poeira, areia, chuva, etc. – e você também recebe +2 em todos os seus testes de Percepção que envolvam a visão.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "membrana-nictitante"
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.547a68568e9082b8"
+    },
+    {
+      "_id": "2683c1d4e8d443e9",
+      "name": "Nadar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 25",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você rola +1d6 ao fazer testes de Força ou Agilidade referentes à natação. Nômade do Deserto Habilidade – Suporte Descrição: Você está acostumado a ambientes desérticos e aprendeu a viver nesses locais. Você recebe um bônus de +1 em todos os seus testes quando está em um ambiente de deserto ou savana. Além disso, você pode passar uma quantidade de dias iguais à sua Força sem precisar ingerir água antes de ficar Desidratado e não é afetado por climas particularmente quentes ou áridos. Olhos de Águia Habilidade (Característica) – Suporte Descrição: Você possui olhos naturalmente potentes, com capacidades de percepção únicas. Você pode rolar +1d6 quando fizer testes que envolvam a visão, e consegue distinguir detalhes a uma distância em quilômetros igual à sua Inteligência. Você também consegue ver pobremente na escuridão, sendo capaz de distinguir vultos e formas, mas não detalhes específicos (como cores, inscrições ou fisionomias).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "nadar"
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.2683c1d4e8d443e9"
+    },
+    {
+      "_id": "c00c7f24121c844c",
+      "name": "Regeneração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 25",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Regeneração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "regeneracao"
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.c00c7f24121c844c"
+    },
+    {
+      "_id": "60fc14a618ea4828",
+      "name": "Resistência ao Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 25",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Resistente a dano por fogo e calor.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-ao-fogo"
+        }
+      },
+      "_key": "!actors.items!d72b1b65b2479bda.60fc14a618ea4828"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "salamandra",
+      "siteId": "salamandra",
+      "categoria": "Besta",
+      "subcategoria": "Anfibio",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!d72b1b65b2479bda"
+}

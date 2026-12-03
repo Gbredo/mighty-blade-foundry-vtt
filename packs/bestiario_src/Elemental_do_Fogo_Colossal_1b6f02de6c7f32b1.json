@@ -1,0 +1,314 @@
+{
+  "_id": "1b6f02de6c7f32b1",
+  "name": "Elemental do Fogo Colossal",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 10
+      },
+      "agilidade": {
+        "value": 10
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 11
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 100,
+        "max": 100
+      },
+      "mana": {
+        "value": 100,
+        "max": 100
+      }
+    },
+    "details": {
+      "tipo": "Elemental (Fogo)",
+      "categoria": "Elemental",
+      "subcategoria": "Fogo",
+      "tamanho": "Colossal",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 5",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -3,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Elemental do Fogo Colossal",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "ba9c0a2c4d31c11e",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "20",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [
+          "+ 11/Fogo"
+        ],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 20 (+ 11/Fogo). Teste de Ataque com +10. Efeito adicional: + 11/Fogo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elemental-do-fogo-colossal-atk-soco-1",
+          "bonusAtaque": 10,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.ba9c0a2c4d31c11e"
+    },
+    {
+      "_id": "ff04d99b7eae3a39",
+      "name": "Aura Flamejante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Aura Flamejante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aura-flamejante"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.ff04d99b7eae3a39"
+    },
+    {
+      "_id": "b69f0ae827b15243",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.b69f0ae827b15243"
+    },
+    {
+      "_id": "4b22f596a8594250",
+      "name": "Imunidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.4b22f596a8594250"
+    },
+    {
+      "_id": "6a7eaf8186df198e",
+      "name": "Língua de Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Língua de Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "lingua-de-fogo"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.6a7eaf8186df198e"
+    },
+    {
+      "_id": "cd6f46df8c0d3f07",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.cd6f46df8c0d3f07"
+    },
+    {
+      "_id": "0054bc0aafde6ffb",
+      "name": "Vulnerabilidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!1b6f02de6c7f32b1.0054bc0aafde6ffb"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elemental-do-fogo-colossal",
+      "siteId": "elemental-do-fogo-colossal",
+      "categoria": "Elemental",
+      "subcategoria": "Fogo",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!1b6f02de6c7f32b1"
+}

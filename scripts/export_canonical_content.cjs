@@ -12,6 +12,7 @@ const { HABILIDADES } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist
 const { EQUIPAMENTOS } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist/data/equipamentos.js"));
 const { CAMINHOS } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist/data/caminhos.js"));
 const { ORGANIZACOES } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist/data/organizacoes.js"));
+const { BESTIARIO } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist/data/bestiario.js"));
 const { HABILIDADES_GERAIS, beneficiosDoNivel, ALIASES_HABILIDADES, HABILIDADES_RETIRADAS, ANTECEDENTES, ALIASES_EQUIPAMENTOS, DESTINO_CAMPOS_FICHA, tabelaDeMovimentoPorCondicao } = require(path.join(WEBSITE_DIR, "packages/rules-core/dist/index.js"));
 
 function slugify(s) {
@@ -398,6 +399,8 @@ function buildOrganizacaoItem(org) {
 }
 
 const OBSIDIAN_HABILIDADES_DIR = "D:\\ArquivosObsidian\\Cofre Obsidian Principal\\RPG\\MB\\banco de dados\\notas das bases mb\\Habilidades";
+const OBSIDIAN_MONSTROS_DIR = "D:\\ArquivosObsidian\\Cofre Obsidian Principal\\RPG\\MB\\banco de dados\\notas das bases mb\\Monstros";
+const OBSIDIAN_MONSTROS_HOMEBREW_DIR = "D:\\ArquivosObsidian\\Cofre Obsidian Principal\\RPG\\MB\\banco de dados\\homebrew\\Monstros";
 
 function cleanObsidianWikilinks(str) {
   if (!str) return "";
@@ -1246,6 +1249,449 @@ function buildJournalEntryForOrg(org) {
   };
 }
 
+function loadObsidianMonstrosMap() {
+  const map = new Map();
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+
+  for (const dir of [OBSIDIAN_MONSTROS_DIR, OBSIDIAN_MONSTROS_HOMEBREW_DIR]) {
+    if (!fs.existsSync(dir)) continue;
+    const isHomebrew = dir === OBSIDIAN_MONSTROS_HOMEBREW_DIR;
+    const files = fs.readdirSync(dir).filter((f) => f.endsWith(".md")).sort((a, b) => a.localeCompare(b, "pt-BR"));
+    for (const file of files) {
+      const fullPath = path.join(dir, file);
+      const content = fs.readFileSync(fullPath, "utf-8");
+      const fallbackTitle = file.replace(/\.md$/i, "");
+      const { fm, nome, rawBody } = parseObsidianFrontmatterAndBody(content, fallbackTitle);
+
+      // Extrair resumo ecológico do callout > [!abstract] se existir
+      let ecologia = "";
+      const ecoMatch = rawBody.match(/>\s*\[!abstract\][^\r\n]*\r?\n((?:>.*\r?\n?)*)/i);
+      if (ecoMatch) {
+        ecologia = cleanObsidianWikilinks(
+          ecoMatch[1].replace(/^>\s?/gm, "").replace(/^\*|\*$/g, "").trim()
+        );
+      }
+
+      const rawRec = Array.isArray(fm.recompensas) ? fm.recompensas : (fm.recompensas ? [fm.recompensas] : []);
+      const recompensas = rawRec.map((r) => cleanObsidianWikilinks(r)).filter(Boolean);
+      const rawHabs = Array.isArray(fm.habilidades) ? fm.habilidades : (fm.habilidades ? [fm.habilidades] : []);
+      const habilidades = rawHabs.map((h) => cleanObsidianWikilinks(h)).filter(Boolean);
+
+      const entry = {
+        nome: fm.nome || nome,
+        categoria: cleanObsidianWikilinks(fm.categoria || ""),
+        subcategoria: cleanObsidianWikilinks(fm.subcategoria || ""),
+        tamanho: cleanObsidianWikilinks(fm.tamanho || ""),
+        ameaca: fm.ameaca !== undefined && fm.ameaca !== "" ? Number(fm.ameaca) : undefined,
+        habitat: cleanObsidianWikilinks(fm.habitat || ""),
+        forca: fm.forca !== undefined ? Number(fm.forca) : undefined,
+        agilidade: fm.agilidade !== undefined ? Number(fm.agilidade) : undefined,
+        inteligencia: fm.inteligencia !== undefined ? Number(fm.inteligencia) : undefined,
+        vontade: fm.vontade !== undefined ? Number(fm.vontade) : undefined,
+        pv: fm.pv !== undefined ? Number(fm.pv) : undefined,
+        pm: fm.pm !== undefined ? Number(fm.pm) : undefined,
+        esquiva: fm.esquiva !== undefined ? Number(fm.esquiva) : undefined,
+        determinacao: fm.determinacao !== undefined ? Number(fm.determinacao) : undefined,
+        bloqueio: fm.bloqueio !== undefined ? Number(fm.bloqueio) : undefined,
+        rd: fm.rd !== undefined ? Number(fm.rd) : undefined,
+        deslocamento: fm.deslocamento !== undefined ? Number(fm.deslocamento) : undefined,
+        corrida: fm.corrida !== undefined ? Number(fm.corrida) : undefined,
+        iniciativa: fm.iniciativa ? String(fm.iniciativa).trim() : "",
+        recompensas,
+        habilidades,
+        fonte: cleanObsidianWikilinks(fm.fonte || ""),
+        origem: cleanObsidianWikilinks(fm.origem || (isHomebrew ? "homebrew" : "")),
+        ecologia,
+      };
+      map.set(norm(entry.nome), entry);
+    }
+  }
+  return map;
+}
+
+const CATEGORIA_LABELS = {
+  Besta: "Besta",
+  Demonio: "Demônio",
+  MortoVivo: "Morto-Vivo",
+  Elemental: "Elemental",
+  Primordial: "Primordial",
+  Humanoide: "Humanoide",
+  Constructo: "Constructo",
+  Espirito: "Espírito",
+};
+
+const SUBCATEGORIA_LABELS = {
+  Mamifero: "Mamífero",
+  Ave: "Ave",
+  Reptil: "Réptil",
+  Anfibio: "Anfíbio",
+  Peixe: "Peixe",
+  Aracnideo: "Aracnídeo",
+  Insectoide: "Insectoide",
+  Verme: "Verme",
+  Enxame: "Enxame",
+  Fogo: "Fogo",
+  Gelo: "Gelo",
+  Relampago: "Relâmpago",
+  Lama: "Lama",
+  Madeira: "Madeira",
+  Pedra: "Pedra",
+  Esqueleto: "Esqueleto",
+  Zumbi: "Zumbi",
+  Espectro: "Espectro",
+  Sombra: "Sombra",
+};
+
+function resolveMonsterImg(categoria, subcategoria) {
+  if (categoria === "Demonio") return "icons/creatures/unholy/demon-fanged-horned-yellow.webp";
+  if (categoria === "MortoVivo") return "icons/svg/bones.svg";
+  if (categoria === "Elemental") return "icons/svg/aura.svg";
+  if (categoria === "Constructo") return "icons/creatures/magical/construct-gargoyle-stone-gray.webp";
+  if (categoria === "Espirito") return "icons/svg/cowled.svg";
+  if (categoria === "Humanoide") return "icons/svg/cowled.svg";
+  const subMap = {
+    Mamifero: "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+    Ave: "icons/creatures/birds/birds-flock-fly-yellow.webp",
+    Reptil: "icons/creatures/reptiles/dragon-horned-blue.webp",
+    Anfibio: "icons/creatures/amphibians/bullfrog-glass-teal.webp",
+    Peixe: "icons/creatures/fish/deepsea-creature-glowing-blue.webp",
+    Aracnideo: "icons/creatures/webs/web-clumped-blue.webp",
+    Insectoide: "icons/creatures/invertebrates/ant-strength-green.webp",
+    Verme: "icons/creatures/tentacles/tentacle-earth-green.webp",
+    Enxame: "icons/creatures/invertebrates/bee-simple-green.webp",
+  };
+  return subMap[subcategoria] || "icons/creatures/abilities/bear-roar-bite-brown.webp";
+}
+
+function buildBestiarioActors(canonicalHabilidades, canonicalMagias) {
+  const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, " ").trim();
+  const obsMap = loadObsidianMonstrosMap();
+
+  // Índice de habilidades/magias canônicas para enriquecer descrições placeholder dos monstros
+  const habLookup = new Map();
+  for (const h of [...canonicalHabilidades, ...canonicalMagias]) {
+    const k = norm(h.name);
+    if (k && !habLookup.has(k)) habLookup.set(k, h);
+    const aliases = h.flags?.["mighty-blade"]?.aliases || [];
+    for (const al of aliases) {
+      const ak = norm(al);
+      if (ak && !habLookup.has(ak)) habLookup.set(ak, h);
+    }
+  }
+
+  const rawSiteList = Array.isArray(BESTIARIO) ? BESTIARIO : Object.values(BESTIARIO || {});
+  const seenNames = new Map();
+  const mergedList = [];
+
+  for (const m of rawSiteList) {
+    const k = norm(m.nome);
+    if (seenNames.has(k)) {
+      // Se já vimos esse nome, manter o que tiver mais informações (ex: ataques/habilidades/fonte)
+      const prevIdx = seenNames.get(k);
+      const prev = mergedList[prevIdx];
+      const prevScore = (prev.ataques?.length || 0) + (prev.habilidades?.length || 0) + (prev.fonte ? 1 : 0);
+      const currScore = (m.ataques?.length || 0) + (m.habilidades?.length || 0) + (m.fonte ? 1 : 0);
+      if (currScore > prevScore) mergedList[prevIdx] = m;
+      continue;
+    }
+    seenNames.set(k, mergedList.length);
+    mergedList.push(m);
+  }
+
+  // Incluir eventuais monstros que existam apenas no Obsidian (ex.: homebrew futuro)
+  for (const [k, obs] of obsMap.entries()) {
+    if (!seenNames.has(k)) {
+      seenNames.set(k, mergedList.length);
+      mergedList.push({
+        id: slugify(obs.nome),
+        nome: obs.nome,
+        categoria: obs.categoria || "Besta",
+        subcategoria: obs.subcategoria || "Mamifero",
+        ameaca: obs.ameaca ?? 1,
+        origem: obs.origem || "homebrew",
+        atributos: {
+          forca: obs.forca ?? 2,
+          agilidade: obs.agilidade ?? 2,
+          inteligencia: obs.inteligencia ?? 2,
+          vontade: obs.vontade ?? 2,
+        },
+        pv: obs.pv ?? 30,
+        pm: obs.pm ?? 10,
+        defesas: {
+          bloqueio: obs.bloqueio || 0,
+          esquiva: obs.esquiva ?? (5 + (obs.agilidade ?? 2)),
+          determinacao: obs.determinacao ?? (8 + (obs.vontade ?? 2)),
+        },
+        movimentacao: {
+          deslocamento: obs.deslocamento ?? 6,
+          corrida: obs.corrida ?? 24,
+          iniciativa: obs.iniciativa || "",
+        },
+        habilidades: (obs.habilidades || []).map((nome) => ({
+          nome,
+          categoria: "Característica",
+          tipo: "Suporte",
+          descricao: "",
+        })),
+        ataques: [],
+        tamanho: obs.tamanho,
+        habitat: obs.habitat,
+        fonte: obs.fonte,
+      });
+    }
+  }
+
+  // Ordenar alfabeticamente por nome (pt-BR)
+  mergedList.sort((a, b) => String(a.nome || "").localeCompare(String(b.nome || ""), "pt-BR"));
+
+  return mergedList.map((m) => {
+    const slug = slugify(m.id || m.nome);
+    const actorId = deterministicId("bestiario", slug);
+    const obs = obsMap.get(norm(m.nome)) || {};
+
+    const forca = Number(m.atributos?.forca ?? obs.forca ?? 0) || 0;
+    const agilidade = Number(m.atributos?.agilidade ?? obs.agilidade ?? 0) || 0;
+    const inteligencia = Number(m.atributos?.inteligencia ?? obs.inteligencia ?? 0) || 0;
+    const vontade = Number(m.atributos?.vontade ?? obs.vontade ?? 0) || 0;
+    const pv = Math.max(1, Number(m.pv ?? obs.pv ?? 10) || 10);
+    const pm = Math.max(0, Number(m.pm ?? obs.pm ?? 0) || 0);
+
+    const esquivaTarget = Number(m.defesas?.esquiva ?? obs.esquiva ?? (5 + agilidade));
+    const detTarget = Number(m.defesas?.determinacao ?? obs.determinacao ?? (8 + vontade));
+    const blqRaw = m.defesas?.bloqueio ?? obs.bloqueio;
+    const blqBonus = (blqRaw !== undefined && Number(blqRaw) > 0) ? (Number(blqRaw) - (5 + forca)) : 0;
+    const esqBonus = esquivaTarget - (5 + agilidade);
+    const detBonus = detTarget - (8 + vontade);
+    const esquivaVoo = Number(m.defesas?.esquivaVoo) || 0;
+
+    // Extrair RD de Obsidian ou de propriedades ["RD 2", "RD2"]
+    let rd = Number(obs.rd) || 0;
+    const props = Array.isArray(m.propriedades) ? [...m.propriedades] : [];
+    if (!rd) {
+      for (const p of props) {
+        const rdMatch = String(p).match(/RD\s*(\d+)/i);
+        if (rdMatch) {
+          rd = Number(rdMatch[1]) || 0;
+          break;
+        }
+      }
+    }
+
+    const deslocamento = Number(m.movimentacao?.deslocamento ?? obs.deslocamento ?? 0) || 0;
+    const corrida = Number(m.movimentacao?.corrida ?? obs.corrida ?? 0) || 0;
+    const iniciativa = String(m.movimentacao?.iniciativa || obs.iniciativa || "").trim();
+
+    const catLabel = CATEGORIA_LABELS[m.categoria] || m.categoria || obs.categoria || "Besta";
+    const subLabel = SUBCATEGORIA_LABELS[m.subcategoria] || m.subcategoria || obs.subcategoria || "";
+    const tipoDisplay = subLabel ? `${catLabel} (${subLabel})` : catLabel;
+    const tamanho = m.tamanho || obs.tamanho || "Médio";
+    const habitat = m.habitat || obs.habitat || "";
+    const espolio = m.espolio || (obs.recompensas?.length ? obs.recompensas.join(", ") : "");
+    const fonte = m.fonte || obs.fonte || "";
+    const origem = m.origem || obs.origem || "oficial-3e";
+
+    // Descrição limpa em texto simples para o textarea e HTML para biography
+    const descParts = [];
+    if (obs.ecologia) descParts.push(obs.ecologia);
+    else if (m.descricao && !m.descricao.trim().startsWith("#")) descParts.push(cleanObsidianWikilinks(m.descricao));
+    if (m.temperamento) descParts.push(`Temperamento: ${m.temperamento}`);
+    if (m.dieta) descParts.push(`Dieta: ${m.dieta}`);
+    if (m.organizacao) descParts.push(`Organização: ${m.organizacao}`);
+    if (props.length) descParts.push(`Propriedades: ${props.join(", ")}`);
+    const descricaoTexto = descParts.join("\n");
+
+    // Itens embutidos: Ataques (arma) + Habilidades/Magias
+    const embeddedItems = [];
+    let itemIdx = 0;
+
+    for (const atk of (m.ataques || [])) {
+      itemIdx++;
+      const atkSlug = slugify(`${slug}-atk-${atk.nome}-${itemIdx}`);
+      const atkId = deterministicId("bestiario-item", atkSlug);
+      const danoStr = atk.extra ? `${atk.dano} (${atk.extra})` : String(atk.dano || "0");
+      const bonusNote = atk.bonusExtra !== undefined ? `Teste de Ataque com +${atk.bonusExtra}.` : "";
+      const extraNote = atk.extra ? ` Efeito adicional: ${atk.extra}.` : "";
+      embeddedItems.push({
+        _id: atkId,
+        name: atk.nome || "Ataque Natural",
+        type: "arma",
+        img: "icons/svg/sword.svg",
+        system: {
+          dano: String(atk.dano || "0"),
+          tipoDano: Array.isArray(atk.tipoDano) ? atk.tipoDano : [],
+          fn: 0,
+          alcance: atk.alcance || "CaC",
+          propriedades: atk.extra ? [atk.extra] : [],
+          equipado: true,
+          efeitos: [],
+          peso: 0,
+          quantidade: 1,
+          custo: 0,
+          description: `<p><strong>${atk.nome}:</strong> Dano ${danoStr}. ${bonusNote}${extraNote}</p>`,
+        },
+        flags: {
+          "mighty-blade": {
+            slug: atkSlug,
+            bonusAtaque: atk.bonusExtra ?? null,
+            ataqueNatural: true,
+          },
+        },
+      });
+    }
+
+    for (const hab of (m.habilidades || [])) {
+      itemIdx++;
+      const habNome = cleanObsidianWikilinks(hab.nome || "");
+      if (!habNome) continue;
+      const habSlug = slugify(`${slug}-hab-${habNome}-${itemIdx}`);
+      const habId = deterministicId("bestiario-item", habSlug);
+      const canon = habLookup.get(norm(habNome));
+
+      const rawDesc = String(hab.descricao || "").trim();
+      const isPlaceholder = !rawDesc || /^Habilidade natural .* da criatura\.?$/i.test(rawDesc);
+      const finalDesc = (!isPlaceholder ? mdToHtml(rawDesc) : (canon?.system?.description || `<p>Habilidade natural <strong>${habNome}</strong>.</p>`));
+
+      const isMagia = hab.categoria === "Magia" || canon?.type === "magia";
+      const tipoLower = String(hab.tipo || canon?.system?.tipo || "suporte").toLowerCase();
+      let tipoFoundry = "suporte";
+      if (tipoLower.includes("reacao") || tipoLower.includes("reação")) tipoFoundry = "reacao";
+      else if (tipoLower.includes("acao") || tipoLower.includes("ação")) tipoFoundry = "acao";
+
+      const custo = Number(hab.mana ?? canon?.system?.custo ?? 0) || 0;
+
+      if (isMagia) {
+        embeddedItems.push({
+          _id: habId,
+          name: habNome,
+          type: "magia",
+          img: canon?.img || "icons/magic/symbols/rune-sigil-horned-blue.webp",
+          system: {
+            tipo: tipoFoundry,
+            fonte: canon?.system?.fonte || "arcana",
+            custo,
+            custoVariavel: !!canon?.system?.custoVariavel,
+            dificuldade: Number(canon?.system?.dificuldade) || 0,
+            dificuldadeTexto: canon?.system?.dificuldadeTexto || "",
+            circulo: Number(canon?.system?.circulo) || 1,
+            nivel: canon?.system?.nivel || "Nv1",
+            requisitos: hab.requisito || canon?.system?.requisitos || "",
+            acesso: [],
+            tipoAcesso: "Monstro",
+            fonteLivro: fonte,
+            exclusivoCom: [],
+            description: finalDesc,
+          },
+          flags: { "mighty-blade": { slug: slugify(habNome) } },
+        });
+      } else {
+        const catLower = String(hab.categoria || canon?.system?.categoria || "caracteristica").toLowerCase();
+        let catFoundry = "caracteristica";
+        if (catLower.includes("tecnica") || catLower.includes("técnica")) catFoundry = "tecnica";
+        else if (catLower.includes("especial")) catFoundry = "especial";
+
+        embeddedItems.push({
+          _id: habId,
+          name: habNome,
+          type: "habilidade",
+          img: canon?.img || "icons/svg/aura.svg",
+          system: {
+            tipo: tipoFoundry,
+            categoria: catFoundry,
+            custo,
+            custoVariavel: !!canon?.system?.custoVariavel,
+            dificuldade: Number(canon?.system?.dificuldade) || 0,
+            dificuldadeTexto: canon?.system?.dificuldadeTexto || "",
+            requisitos: hab.requisito || canon?.system?.requisitos || "",
+            acesso: [],
+            tipoAcesso: "Monstro",
+            nivel: canon?.system?.nivel || "Nv1",
+            fonteLivro: fonte,
+            exclusivoCom: [],
+            bonusAtributo: { atributo: "", valor: 0 },
+            efeitos: canon?.system?.efeitos || [],
+            description: finalDesc,
+          },
+          flags: { "mighty-blade": { slug: slugify(habNome) } },
+        });
+      }
+    }
+
+    const tamLower = String(tamanho).toLowerCase();
+    const tokenSize = tamLower.includes("colossal") ? 3 : tamLower.includes("grande") ? 2 : 1;
+    const img = resolveMonsterImg(m.categoria, m.subcategoria);
+
+    return {
+      _id: actorId,
+      name: m.nome,
+      type: "npc",
+      img,
+      system: {
+        attributes: {
+          forca: { value: forca },
+          agilidade: { value: agilidade },
+          inteligencia: { value: inteligencia },
+          vontade: { value: vontade },
+        },
+        resources: {
+          vida: { value: pv, max: pv },
+          mana: { value: pm, max: pm },
+        },
+        details: {
+          tipo: tipoDisplay,
+          categoria: m.categoria || "Besta",
+          subcategoria: m.subcategoria || "",
+          tamanho,
+          nivel: Number(m.ameaca) || 0,
+          ameacaNaoInformada: !!m.ameacaNaoInformada,
+          rd,
+          esquivaVoo,
+          habitat,
+          espolio,
+          fonte,
+          origem,
+          propriedades: props,
+          descricao: descricaoTexto,
+          aflicoes: [],
+        },
+        defesasBonus: {
+          bloqueio: blqBonus,
+          esquiva: esqBonus,
+          determinacao: detBonus,
+        },
+        movimentacaoOverride: {
+          deslocamento,
+          corrida,
+          iniciativa,
+        },
+        biography: mdToHtml(descricaoTexto),
+      },
+      prototypeToken: {
+        name: m.nome,
+        displayName: 20,
+        actorLink: false,
+        width: tokenSize,
+        height: tokenSize,
+        texture: { src: img },
+        disposition: -1,
+        displayBars: 20,
+        bar1: { attribute: "resources.vida" },
+        bar2: { attribute: "resources.mana" },
+      },
+      items: embeddedItems,
+      flags: {
+        "mighty-blade": {
+          slug,
+          siteId: m.id || slug,
+          categoria: m.categoria || "Besta",
+          subcategoria: m.subcategoria || "",
+          ameaca: Number(m.ameaca) || 0,
+          origem,
+        },
+      },
+    };
+  });
+}
+
 async function run() {
   console.log("=== EXPORTADOR DE CONTEÚDO CANÔNICO MIGHTY BLADE 3e ===");
 
@@ -1285,6 +1731,9 @@ async function run() {
   const canonicalEquipamentos = equipList.map(buildEquipmentItem);
   console.log("✓ Equipamentos processados: " + canonicalEquipamentos.length);
 
+  const canonicalBestiario = buildBestiarioActors(canonicalHabilidades, canonicalMagias);
+  console.log("✓ Bestiário (Monstros & Criaturas) processados (Site + Obsidian): " + canonicalBestiario.length);
+
   const canonicalDiarios = [
     buildMasterRacasJournal(racasList),
     ...racasList.map(buildJournalEntryForRace),
@@ -1302,10 +1751,11 @@ async function run() {
     habilidades: canonicalHabilidades,
     magias: canonicalMagias,
     equipamentos: canonicalEquipamentos,
+    bestiario: canonicalBestiario,
     diarios: canonicalDiarios,
   };
 
-  // Garante _id e _key padronizados em todos os itens e diários
+  // Garante _id e _key padronizados em todos os itens, atores e diários
   for (const [packName, items] of Object.entries(packsMap)) {
     for (const item of items) {
       const itemSlug = item.flags?.["mighty-blade"]?.slug || slugify(item.name || item.id || "");
@@ -1313,7 +1763,9 @@ async function run() {
         item._id = deterministicId(packName, itemSlug);
       }
       if (!item._key) {
-        item._key = packName === "diarios" ? `!journal!${item._id}` : `!items!${item._id}`;
+        if (packName === "diarios") item._key = `!journal!${item._id}`;
+        else if (packName === "bestiario") item._key = `!actors!${item._id}`;
+        else item._key = `!items!${item._id}`;
       }
       if (Array.isArray(item.pages)) {
         for (const page of item.pages) {
@@ -1322,6 +1774,16 @@ async function run() {
           }
           if (!page._key) {
             page._key = `!journal.pages!${item._id}.${page._id}`;
+          }
+        }
+      }
+      if (packName === "bestiario" && Array.isArray(item.items)) {
+        for (const emb of item.items) {
+          if (!emb._id) {
+            emb._id = deterministicId("bestiario-item", slugify(`${item._id}-${emb.name || ""}`));
+          }
+          if (!emb._key) {
+            emb._key = `!actors.items!${item._id}.${emb._id}`;
           }
         }
       }
@@ -1369,6 +1831,7 @@ async function run() {
     'export const CANONICAL_HABILIDADES = ' + JSON.stringify(canonicalHabilidades, null, 2) + ';\n\n' +
     'export const CANONICAL_MAGIAS = ' + JSON.stringify(canonicalMagias, null, 2) + ';\n\n' +
     'export const CANONICAL_EQUIPAMENTOS = ' + JSON.stringify(canonicalEquipamentos, null, 2) + ';\n\n' +
+    'export const CANONICAL_BESTIARIO = ' + JSON.stringify(canonicalBestiario, null, 2) + ';\n\n' +
     'export const CANONICAL_DIARIOS = ' + JSON.stringify(canonicalDiarios, null, 2) + ';\n\n' +
     'export const CANONICAL_HABILIDADES_GERAIS_IDS = ' + JSON.stringify(canonicalHabilidadesGeraisIds, null, 2) + ';\n\n' +
     'export const CANONICAL_HABILIDADES_POR_NIVEL = ' + JSON.stringify(canonicalHabilidadesPorNivel, null, 2) + ';\n\n' +

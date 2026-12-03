@@ -1,0 +1,277 @@
+{
+  "_id": "d1d552daf25dcc99",
+  "name": "Humano Desclassificado Zumbi",
+  "type": "npc",
+  "img": "icons/svg/bones.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 3
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "details": {
+      "tipo": "Morto-Vivo (Zumbi)",
+      "categoria": "MortoVivo",
+      "subcategoria": "Zumbi",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 17",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Humano Desclassificado Zumbi",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/bones.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "97e7a13a17e11124",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "3",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 3. Teste de Ataque com +3.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "humano-desclassificado-zumbi-atk-soco-1",
+          "bonusAtaque": 3,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.97e7a13a17e11124"
+    },
+    {
+      "_id": "ea0777b03d61839a",
+      "name": "Espada Curta",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "9",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Espada Curta:</strong> Dano 9. Teste de Ataque com +3.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "humano-desclassificado-zumbi-atk-espada-curta-2",
+          "bonusAtaque": 3,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.ea0777b03d61839a"
+    },
+    {
+      "_id": "cd915eda8947ad89",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.cd915eda8947ad89"
+    },
+    {
+      "_id": "bcf1e6fe874aee9b",
+      "name": "Resistência a Corte",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Corte</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-corte"
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.bcf1e6fe874aee9b"
+    },
+    {
+      "_id": "d85d33311b0fef0d",
+      "name": "Resistência a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-frio"
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.d85d33311b0fef0d"
+    },
+    {
+      "_id": "61bd1241017b0774",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!d1d552daf25dcc99.61bd1241017b0774"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "humano-desclassificado-zumbi",
+      "siteId": "humano-desclassificado-zumbi",
+      "categoria": "MortoVivo",
+      "subcategoria": "Zumbi",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!d1d552daf25dcc99"
+}

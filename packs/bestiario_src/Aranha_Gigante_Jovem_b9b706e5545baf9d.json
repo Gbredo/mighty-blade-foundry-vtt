@@ -1,0 +1,317 @@
+{
+  "_id": "b9b706e5545baf9d",
+  "name": "Aranha Gigante Jovem",
+  "type": "npc",
+  "img": "icons/creatures/webs/web-clumped-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "details": {
+      "tipo": "Besta (Aracnídeo)",
+      "categoria": "Besta",
+      "subcategoria": "Aracnideo",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Carapaça de Quitina, Glândula de Veneno, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 22",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Aracnídeo), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 4,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Criatura do tipo Besta (Aracnídeo), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Aranha Gigante Jovem",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/webs/web-clumped-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "959d55da0deb4fe7",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 8. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aranha-gigante-jovem-atk-mordida-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.959d55da0deb4fe7"
+    },
+    {
+      "_id": "b717fed423ce33a7",
+      "name": "Garras",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "6",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garras:</strong> Dano 6. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aranha-gigante-jovem-atk-garras-2",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.b717fed423ce33a7"
+    },
+    {
+      "_id": "bb2bd83f5f788bdf",
+      "name": "Arborícola",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 22",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes nas copas das árvores"
+          }
+        ],
+        "description": "<p>Você passou muitos anos explorando as copas das árvores, e se sente à vontade entre os galhos. Você é automaticamente bem-sucedido em testes para escalar árvores e seu Deslocamento não é reduzido quando estiver se movimentando pelas copas das árvores. Você também recebe um bônus de +2 em todos os seus testes para se mover em silêncio, se esconder e se movimentar enquanto estiver em cima de uma árvore.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "arboricola"
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.bb2bd83f5f788bdf"
+    },
+    {
+      "_id": "dc3d3f3fbb2d7aec",
+      "name": "Ataque Venenoso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 22",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Venenoso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-venenoso"
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.dc3d3f3fbb2d7aec"
+    },
+    {
+      "_id": "8d7834b5264b0bb2",
+      "name": "Brigão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 22",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você está acostumado a combater desarmado. Você rola +1 em seus ataques desarmados e adiciona +2 os danos desses ataques.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "brigao"
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.8d7834b5264b0bb2"
+    },
+    {
+      "_id": "c8b1d2a28480cfa7",
+      "name": "Miriápode",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 22",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui seis ou mais membros locomotores. Você não pode ser derrubado, arrastado ou ter a sua movimentação negada por qualquer criatura com menos do que o dobro do seu peso. Efeitos mágicos que o derrubem, arrastem ou neguem sua movimentação funcionam normalmente. Além disso, você é capaz de escalar qualquer superfície (incluindo tetos) com a sua velocidade normal. Finalmente, se você for derrubado de alguma forma, você pode se levantar como uma ação livre durante o seu turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "miriapode"
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.c8b1d2a28480cfa7"
+    },
+    {
+      "_id": "a29310ada3183257",
+      "name": "Visão Noturna",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 22",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Visão Noturna</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "visao-noturna"
+        }
+      },
+      "_key": "!actors.items!b9b706e5545baf9d.a29310ada3183257"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "aranha-gigante-jovem",
+      "siteId": "aranha-gigante-jovem",
+      "categoria": "Besta",
+      "subcategoria": "Aracnideo",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!b9b706e5545baf9d"
+}

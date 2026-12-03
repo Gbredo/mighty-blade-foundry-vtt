@@ -1,0 +1,283 @@
+{
+  "_id": "62c27981446438e1",
+  "name": "Besouro Guilhotina Jovem",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/ant-strength-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 80,
+        "max": 80
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Insectoide)",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Carapaça de Quitina, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 31",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Insectóide), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 4,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Criatura do tipo Besta (Insectóide), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Besouro Guilhotina Jovem",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/invertebrates/ant-strength-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "39ed31561e2a1629",
+      "name": "Mandíbulas",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "14",
+        "tipoDano": [
+          "Corte",
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mandíbulas:</strong> Dano 14. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "besouro-guilhotina-jovem-atk-mandibulas-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.39ed31561e2a1629"
+    },
+    {
+      "_id": "15847e1e48a502f3",
+      "name": "Ataque do Búfalo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 31",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça uma manobra de encontrão. Se acertar o ataque, além de causar o dano normal pelo encontrão, o alvo precisa vencer um teste de Força (Dificuldade igual à sua Determinação mais a FN da arma que estiver usando) ou será derrubado.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Alvos com o dobro do seu peso não são afetados.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-do-bufalo"
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.15847e1e48a502f3"
+    },
+    {
+      "_id": "847ef3bcff472bac",
+      "name": "Ataque Esmagador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 31",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Esmagador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-esmagador"
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.847ef3bcff472bac"
+    },
+    {
+      "_id": "a8a30f323ed8e913",
+      "name": "Enterrar-se",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 31",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Como uma ação de rodada completa, você pode se enterrar no solo, cobrindo seu corpo com o sedimento ao seu redor, até ficar com apenas o topo da cabeça de fora. O sedimento é solto o suficiente para permitir que você saia do buraco que escavou como uma ação livre, e enquanto se mantiver enterrado dessa forma, você recebe um bônus de +1d6 em seus testes de Camuflar-se. Escalador Perfeito Habilidade (Técnica) – Suporte Descrição: Você é capaz de escalar com total controle em qualquer direção e sobre qualquer superfície! Você consegue escalar qualquer tipo de material ou superfície (incluindo tetos) com seu Deslocamento normal (incluindo corrida), automaticamente. Em qualquer ocasião em que precise fazer um teste de Escalar, você recebe +2d6 no teste.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "enterrar-se"
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.a8a30f323ed8e913"
+    },
+    {
+      "_id": "f52d3613c93c92a0",
+      "name": "Marfim",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 31",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um par (ou mais de um par) de presas extremamente agudas que permitem que seus ataques com suas presas causem dano por Perfuração ao invés de Corte ou Contusão (dependendo do tipo de dano normal do ataque) à sua escolha, além de causarem +3 de dano.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "marfim"
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.f52d3613c93c92a0"
+    },
+    {
+      "_id": "cf26201c9c074f38",
+      "name": "Miriápode",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 31",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui seis ou mais membros locomotores. Você não pode ser derrubado, arrastado ou ter a sua movimentação negada por qualquer criatura com menos do que o dobro do seu peso. Efeitos mágicos que o derrubem, arrastem ou neguem sua movimentação funcionam normalmente. Além disso, você é capaz de escalar qualquer superfície (incluindo tetos) com a sua velocidade normal. Finalmente, se você for derrubado de alguma forma, você pode se levantar como uma ação livre durante o seu turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "miriapode"
+        }
+      },
+      "_key": "!actors.items!62c27981446438e1.cf26201c9c074f38"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "besouro-guilhotina-jovem",
+      "siteId": "besouro-guilhotina-jovem",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!62c27981446438e1"
+}

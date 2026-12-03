@@ -1,0 +1,327 @@
+{
+  "_id": "c47d8e2b9a1dc593",
+  "name": "Kasuar",
+  "type": "npc",
+  "img": "icons/creatures/birds/birds-flock-fly-yellow.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 60,
+        "max": 60
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Ave)",
+      "categoria": "Besta",
+      "subcategoria": "Ave",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Floresta",
+      "espolio": "Penas, Carne de Ave",
+      "fonte": "Codex Monstrorum, pág. 88",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Ave), nativa de Floresta. Classificada como Ameaça 1.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Criatura do tipo Besta (Ave), nativa de Floresta. Classificada como Ameaça 1.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Kasuar",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/birds/birds-flock-fly-yellow.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "444f01759cd40025",
+      "name": "Garra",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "12",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garra:</strong> Dano 12. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "kasuar-atk-garra-1",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.444f01759cd40025"
+    },
+    {
+      "_id": "3f2965464e157bc3",
+      "name": "Bico",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "10",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Bico:</strong> Dano 10. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "kasuar-atk-bico-2",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.3f2965464e157bc3"
+    },
+    {
+      "_id": "e7b1e194b764ecc1",
+      "name": "Asas Fracas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 88",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Asas Fracas</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-fracas"
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.e7b1e194b764ecc1"
+    },
+    {
+      "_id": "7cee3f6cf2464185",
+      "name": "Brigão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 88",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você está acostumado a combater desarmado. Você rola +1 em seus ataques desarmados e adiciona +2 os danos desses ataques.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "brigao"
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.7cee3f6cf2464185"
+    },
+    {
+      "_id": "b17a8935c7b83750",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 88",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.b17a8935c7b83750"
+    },
+    {
+      "_id": "3c5805d3d3e28940",
+      "name": "Patas Fortes",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 88",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "testes de corrida, salto e para evitar quedas"
+          }
+        ],
+        "description": "<p>Você possui pernas mais fortes do que a maioria dos membros da sua raça. Você pode rolar +1d6 quando fizer testes de corrida, salto, evitar quedas, etc. Além disso, o dano dos seus ataques com cascos é aumentado em +2.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "patas-fortes"
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.3c5805d3d3e28940"
+    },
+    {
+      "_id": "e711865763c01e62",
+      "name": "Rugido do Predador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 25,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 88",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você emite um rugido amedrontador. Todos os oponentes que estiverem a até 10 metros à sua frente que tiverem uma Determinação menor do que a sua ficam Amedrontados por 1 turno.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Um oponente só é afetado por esta habilidade uma vez por combate. Este é um efeito de Medo.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "rugido-do-predador"
+        }
+      },
+      "_key": "!actors.items!c47d8e2b9a1dc593.e711865763c01e62"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "kasuar",
+      "siteId": "kasuar",
+      "categoria": "Besta",
+      "subcategoria": "Ave",
+      "ameaca": 1,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!c47d8e2b9a1dc593"
+}

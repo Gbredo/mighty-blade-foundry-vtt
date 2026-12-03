@@ -1,0 +1,252 @@
+{
+  "_id": "edee48f84fb7e75f",
+  "name": "Aríete",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 50,
+        "max": 50
+      },
+      "mana": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Planície, Savana e Tundra",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 23",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Planície, Savana e Tundra. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Planície, Savana e Tundra. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Aríete",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "27e05c1be4595a2b",
+      "name": "Chifre",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Chifre:</strong> Dano 8. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ariete-atk-chifre-1",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!edee48f84fb7e75f.27e05c1be4595a2b"
+    },
+    {
+      "_id": "f67699b482acdcf1",
+      "name": "Cascos",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "6",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Cascos:</strong> Dano 6. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ariete-atk-cascos-2",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!edee48f84fb7e75f.f67699b482acdcf1"
+    },
+    {
+      "_id": "25ddf50da09d356b",
+      "name": "Marrada",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 23",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "chifres",
+            "dano": "Forca+2",
+            "tipoDano": "Contusao"
+          }
+        ],
+        "description": "<p>Você pode desferir um poderoso golpe com seus chifres. Este é um ataque desarmado que causa dano igual à Força +2/Contusão. Caso use esse ataque com uma ação de Encontrão, o alvo precisa vencer um teste de Força (Dificuldade igual à sua Determinação +2) ou será derrubado. Membrana Nictitante Habilidade (Característica) – Suporte Descrição: Seus olhos possuem uma segunda pálpebra que serve para manter seus olhos limpos e ampliar a visão. Você consegue enxergar normalmente no escuro e não é afetado por efeitos não-mágicos que restrinjam a visão – como água lamacenta, fumaça, poeira, areia, chuva, etc. – e você também recebe +2 em todos os seus testes de Percepção que envolvam a visão.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "marrada"
+        }
+      },
+      "_key": "!actors.items!edee48f84fb7e75f.25ddf50da09d356b"
+    },
+    {
+      "_id": "95928a7beadec11c",
+      "name": "Montaria",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 23",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Montaria</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "montaria"
+        }
+      },
+      "_key": "!actors.items!edee48f84fb7e75f.95928a7beadec11c"
+    },
+    {
+      "_id": "13ba76921c35a0c9",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 23",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!edee48f84fb7e75f.13ba76921c35a0c9"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "ariete",
+      "siteId": "ariete",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!edee48f84fb7e75f"
+}

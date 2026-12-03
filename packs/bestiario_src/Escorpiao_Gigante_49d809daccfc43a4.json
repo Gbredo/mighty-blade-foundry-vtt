@@ -1,0 +1,311 @@
+{
+  "_id": "49d809daccfc43a4",
+  "name": "Escorpião Gigante",
+  "type": "npc",
+  "img": "icons/creatures/webs/web-clumped-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 7
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 90,
+        "max": 90
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Aracnídeo)",
+      "categoria": "Besta",
+      "subcategoria": "Aracnideo",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 3,
+      "esquivaVoo": 0,
+      "habitat": "Deserto, Montanha, Savana",
+      "espolio": "Carapaça de Quitina, Glândula de Veneno, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 64",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 3"
+      ],
+      "descricao": "Criatura do tipo Besta (Aracnídeo), nativa de Deserto, Montanha, Savana. Classificada como Ameaça 0.*\nPropriedades: RD 3",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 5,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>Criatura do tipo Besta (Aracnídeo), nativa de Deserto, Montanha, Savana. Classificada como Ameaça 0.*<br>Propriedades: RD 3</p>"
+  },
+  "prototypeToken": {
+    "name": "Escorpião Gigante",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/webs/web-clumped-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "1d110ccb71d2e09d",
+      "name": "Garras",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "20",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garras:</strong> Dano 20. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escorpiao-gigante-atk-garras-1",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.1d110ccb71d2e09d"
+    },
+    {
+      "_id": "2ee6ebcb63b5bcef",
+      "name": "Ferrão",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "16",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Ferrão:</strong> Dano 16. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escorpiao-gigante-atk-ferrao-2",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.2ee6ebcb63b5bcef"
+    },
+    {
+      "_id": "93f9e17cca1004b4",
+      "name": "Atacar com a Cauda",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 64",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Atacar com a Cauda</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "atacar-com-a-cauda"
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.93f9e17cca1004b4"
+    },
+    {
+      "_id": "6b3b5bc5e813c36d",
+      "name": "Ataque Esmagador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 64",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Esmagador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-esmagador"
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.6b3b5bc5e813c36d"
+    },
+    {
+      "_id": "adc8505a449f7bb6",
+      "name": "Ataque Venenoso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 64",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Venenoso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-venenoso"
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.adc8505a449f7bb6"
+    },
+    {
+      "_id": "4a47a3dd68e4efff",
+      "name": "Miriápode",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 64",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui seis ou mais membros locomotores. Você não pode ser derrubado, arrastado ou ter a sua movimentação negada por qualquer criatura com menos do que o dobro do seu peso. Efeitos mágicos que o derrubem, arrastem ou neguem sua movimentação funcionam normalmente. Além disso, você é capaz de escalar qualquer superfície (incluindo tetos) com a sua velocidade normal. Finalmente, se você for derrubado de alguma forma, você pode se levantar como uma ação livre durante o seu turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "miriapode"
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.4a47a3dd68e4efff"
+    },
+    {
+      "_id": "9403ad908f763d3e",
+      "name": "Visão Noturna",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 64",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Visão Noturna</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "visao-noturna"
+        }
+      },
+      "_key": "!actors.items!49d809daccfc43a4.9403ad908f763d3e"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "escorpiao-gigante",
+      "siteId": "escorpiao-gigante",
+      "categoria": "Besta",
+      "subcategoria": "Aracnideo",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!49d809daccfc43a4"
+}

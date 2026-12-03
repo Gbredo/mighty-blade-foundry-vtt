@@ -1,0 +1,221 @@
+{
+  "_id": "843918e9e91c6f87",
+  "name": "Corvo",
+  "type": "npc",
+  "img": "icons/creatures/birds/birds-flock-fly-yellow.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 5
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Besta (Ave)",
+      "categoria": "Besta",
+      "subcategoria": "Ave",
+      "tamanho": "Miúdo",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Floresta, Montanha,",
+      "espolio": "Penas, Carne de Ave",
+      "fonte": "Codex Monstrorum, pág. 50",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Ave), nativa de Floresta, Montanha,. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 2,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>Criatura do tipo Besta (Ave), nativa de Floresta, Montanha,. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Corvo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/birds/birds-flock-fly-yellow.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "0280e2020c92a3c6",
+      "name": "Bicada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "2",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Bicada:</strong> Dano 2. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corvo-atk-bicada-1",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!843918e9e91c6f87.0280e2020c92a3c6"
+    },
+    {
+      "_id": "8dd9bce1c71484aa",
+      "name": "Asas Pesadas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Asas) para Draganos",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 50",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "voo",
+            "velocidade": "dobro"
+          }
+        ],
+        "description": "<p>Você possui grandes asas e pode voar, precisando de um espaço igual à sua envergadura para pegar impulso antes de alçar voo. Quando estiver voando, você não pode parar no ar (mas pode planar) e seu deslocamento é o dobro de seu deslocamento normal.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: O dano de qualquer manobra de Encontrão usada em voo é duplicado (mas o dano da arma que você usar no Encontrão não é alterado, nem quaisquer outros possíveis efeitos do Encontrão).</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-pesadas"
+        }
+      },
+      "_key": "!actors.items!843918e9e91c6f87.8dd9bce1c71484aa"
+    },
+    {
+      "_id": "b54387bbd615559f",
+      "name": "Contato com Espíritos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 5,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 50",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode se comunicar com os espíritos que estejam próximos. Você é capaz de ouvir e ver qualquer espírito num raio de 20 metros. Esse efeito dura 10 minutos. Você pode gastar 10 Pontos de Mana enquanto estiver sob o efeito dessa Habilidade para ser capaz de tocar espíritos por 1 minuto.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "contato-com-espiritos"
+        }
+      },
+      "_key": "!actors.items!843918e9e91c6f87.b54387bbd615559f"
+    },
+    {
+      "_id": "d1504913f1400130",
+      "name": "Discernimento Limitado",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 50",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Discernimento Limitado</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "discernimento-limitado"
+        }
+      },
+      "_key": "!actors.items!843918e9e91c6f87.d1504913f1400130"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "corvo",
+      "siteId": "corvo",
+      "categoria": "Besta",
+      "subcategoria": "Ave",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!843918e9e91c6f87"
+}

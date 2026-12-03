@@ -1,0 +1,181 @@
+{
+  "_id": "990181f98b79fe25",
+  "name": "Cavalo de Guerra",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 7
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 60,
+        "max": 60
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -2,
+      "esquiva": 1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 12,
+      "corrida": 48,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Cavalo de Guerra",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "51f997198d1bc942",
+      "name": "Coice de Batalha",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "10",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Coice de Batalha:</strong> Dano 10. Teste de Ataque com +0.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "cavalo-de-guerra-atk-coice-de-batalha-1",
+          "bonusAtaque": 0,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!990181f98b79fe25.51f997198d1bc942"
+    },
+    {
+      "_id": "dcbfede18b51dc64",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 8. Teste de Ataque com +0.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "cavalo-de-guerra-atk-mordida-2",
+          "bonusAtaque": 0,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!990181f98b79fe25.dcbfede18b51dc64"
+    },
+    {
+      "_id": "bd9e01e65c3a778e",
+      "name": "Treinado para Guerra",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Imune ao pânico por estrondos e sons de batalha. Pode ser montado com armaduras pesadas e investir em combate.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "treinado-para-guerra"
+        }
+      },
+      "_key": "!actors.items!990181f98b79fe25.bd9e01e65c3a778e"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "cavalo-de-guerra",
+      "siteId": "cavalo-de-guerra",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!990181f98b79fe25"
+}

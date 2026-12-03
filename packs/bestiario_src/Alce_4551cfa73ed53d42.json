@@ -1,0 +1,317 @@
+{
+  "_id": "4551cfa73ed53d42",
+  "name": "Alce",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 70,
+        "max": 70
+      },
+      "mana": {
+        "value": 70,
+        "max": 70
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Floresta e Tundra",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 19",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Floresta e Tundra. Classificada como Ameaça 2.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Floresta e Tundra. Classificada como Ameaça 2.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Alce",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "af30fde41b288df1",
+      "name": "Chifre",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "20",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Chifre:</strong> Dano 20. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "alce-atk-chifre-1",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.af30fde41b288df1"
+    },
+    {
+      "_id": "a558fe0d8180287d",
+      "name": "Cascos",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "12",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Cascos:</strong> Dano 12. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "alce-atk-cascos-2",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.a558fe0d8180287d"
+    },
+    {
+      "_id": "015660f0a21c66c3",
+      "name": "Ataque do Búfalo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 19",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça uma manobra de encontrão. Se acertar o ataque, além de causar o dano normal pelo encontrão, o alvo precisa vencer um teste de Força (Dificuldade igual à sua Determinação mais a FN da arma que estiver usando) ou será derrubado.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Alvos com o dobro do seu peso não são afetados.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-do-bufalo"
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.015660f0a21c66c3"
+    },
+    {
+      "_id": "842ae26523e86bda",
+      "name": "Chifres Poderosos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Codex Monstrorum, pág. 19",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "chifres",
+            "dano": "Forca+4",
+            "tipoDano": "Contusao",
+            "efeitoAdicional": "Confronto de Força: falha → alvo cai e fica Atordoado por 1 turno"
+          }
+        ],
+        "description": "<p>Você pode desferir uma marrada poderosa com seus chifres, causando dano igual à Força +4/Contusão. Qualquer alvo atingido por um ataque feito com seus chifres precisa vencer um confronto de Força contra você ou será derrubado. Se o alvo for derrubado, ele ficará Atordoado por 1 turno.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: As fêmeas recebem a Habilidade Faro como Habilidade Automática ao invés desta.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "chifres-poderosos"
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.842ae26523e86bda"
+    },
+    {
+      "_id": "4bd6fdf9ed89c179",
+      "name": "Montaria",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 19",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Montaria</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "montaria"
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.4bd6fdf9ed89c179"
+    },
+    {
+      "_id": "c4e6a7021a75c5fc",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 19",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.c4e6a7021a75c5fc"
+    },
+    {
+      "_id": "97e64dd21ed191b3",
+      "name": "Resistência ao Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 19",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência ao Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-ao-frio"
+        }
+      },
+      "_key": "!actors.items!4551cfa73ed53d42.97e64dd21ed191b3"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "alce",
+      "siteId": "alce",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 2,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!4551cfa73ed53d42"
+}

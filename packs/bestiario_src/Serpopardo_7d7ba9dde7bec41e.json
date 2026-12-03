@@ -1,0 +1,417 @@
+{
+  "_id": "7d7ba9dde7bec41e",
+  "name": "Serpopardo",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 100,
+        "max": 100
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 123",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 2.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 1,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 2.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Serpopardo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "010bb01069387441",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "23",
+        "tipoDano": [
+          "Corte",
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "H",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 23. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "serpopardo-atk-mordida-1",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.010bb01069387441"
+    },
+    {
+      "_id": "a51d70d58888b0d0",
+      "name": "Garras",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "18",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garras:</strong> Dano 18. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "serpopardo-atk-garras-2",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.a51d70d58888b0d0"
+    },
+    {
+      "_id": "701b7fa16f435087",
+      "name": "Arborícola",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes nas copas das árvores"
+          }
+        ],
+        "description": "<p>Você passou muitos anos explorando as copas das árvores, e se sente à vontade entre os galhos. Você é automaticamente bem-sucedido em testes para escalar árvores e seu Deslocamento não é reduzido quando estiver se movimentando pelas copas das árvores. Você também recebe um bônus de +2 em todos os seus testes para se mover em silêncio, se esconder e se movimentar enquanto estiver em cima de uma árvore.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "arboricola"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.701b7fa16f435087"
+    },
+    {
+      "_id": "b720270315bc3a50",
+      "name": "Ataque Preciso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Preciso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-preciso"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.b720270315bc3a50"
+    },
+    {
+      "_id": "e7f3f051fd234e13",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.e7f3f051fd234e13"
+    },
+    {
+      "_id": "993bada5dd6536ce",
+      "name": "Escamas Grossas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "bloqueio",
+            "valor": 2
+          },
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "esquiva",
+            "valor": 2
+          },
+          {
+            "tipo": "reducaoDano",
+            "valor": 2,
+            "contra": "qualquer fonte"
+          }
+        ],
+        "description": "<p>Suas escamas são particularmente resistentes e fortes. Você tem Defesa +2 e você reduz todo o dano que sofrer em 2, independente da fonte (esses bônus de Defesa e redução de dano contam como Armadura).</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escamas-grossas"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.993bada5dd6536ce"
+    },
+    {
+      "_id": "1832694f399d3dd7",
+      "name": "Investida Mortal",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça uma manobra de encontrão contra um alvo. Se acertar, esse ataque causa +10 de dano e deixa o alvo Atordoado por 1 turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "investida-mortal"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.1832694f399d3dd7"
+    },
+    {
+      "_id": "6da74b2daa965c18",
+      "name": "Marfim",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um par (ou mais de um par) de presas extremamente agudas que permitem que seus ataques com suas presas causem dano por Perfuração ao invés de Corte ou Contusão (dependendo do tipo de dano normal do ataque) à sua escolha, além de causarem +3 de dano.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "marfim"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.6da74b2daa965c18"
+    },
+    {
+      "_id": "e58f6442e1dd6f78",
+      "name": "Mordida Poderosa",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 123",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "mordida",
+            "dano": "Forca+4",
+            "tipoDano": "Corte"
+          }
+        ],
+        "description": "<p>Você pode usar seus dentes para fazer um ataque desarmado. O dano da sua mordida é igual a Força +4/Corte.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-poderosa"
+        }
+      },
+      "_key": "!actors.items!7d7ba9dde7bec41e.e58f6442e1dd6f78"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "serpopardo",
+      "siteId": "serpopardo",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 2,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!7d7ba9dde7bec41e"
+}

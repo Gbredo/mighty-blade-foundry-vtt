@@ -1,0 +1,224 @@
+{
+  "_id": "cb6fcd642444ea98",
+  "name": "Camelo",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Deserto e Savana",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 35",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Deserto e Savana. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": -1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Deserto e Savana. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Camelo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "103cb657090c1ddc",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "12",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 12. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "camelo-atk-mordida-1",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!cb6fcd642444ea98.103cb657090c1ddc"
+    },
+    {
+      "_id": "9041e0f8394d9e19",
+      "name": "Corcova",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 35",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é capaz de acumular água e energia – na forma de gordura – em seu organismo. Você pode ficar um número de dias igual à sua Força sem comer antes de começar a sofrer efeitos de desnutrição. Além disso, você pode ficar sem beber por um número de dias igual à 3 vezes sua Força antes de sentir efeitos de desidratação.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corcova"
+        }
+      },
+      "_key": "!actors.items!cb6fcd642444ea98.9041e0f8394d9e19"
+    },
+    {
+      "_id": "d07e8ad652ec58d3",
+      "name": "Nômade do Deserto",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Gnoll",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 35",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "testes em ambiente de deserto ou savana"
+          }
+        ],
+        "description": "<p>Você está acostumado a ambientes desérticos e aprendeu a viver nesses locais. Você recebe um bônus de +1 em todos os seus testes quando está em um ambiente de deserto ou savana. Além disso, você pode passar uma quantidade de dias iguais à sua Força sem precisar ingerir água antes de ficar Desidratado e não é afetado por climas particularmente quentes ou áridos.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "nomade-do-deserto"
+        }
+      },
+      "_key": "!actors.items!cb6fcd642444ea98.d07e8ad652ec58d3"
+    },
+    {
+      "_id": "aba961bfe0c9a92e",
+      "name": "Paquiderme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 35",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Paquiderme</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "paquiderme"
+        }
+      },
+      "_key": "!actors.items!cb6fcd642444ea98.aba961bfe0c9a92e"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "camelo",
+      "siteId": "camelo",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!cb6fcd642444ea98"
+}

@@ -1,0 +1,250 @@
+{
+  "_id": "52943dfa0ebdd7c3",
+  "name": "Elemental do Gelo Pequeno",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 3
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Elemental (Gelo)",
+      "categoria": "Elemental",
+      "subcategoria": "Gelo",
+      "tamanho": "Pequeno",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 7",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Propriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 1,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": "<p>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Elemental do Gelo Pequeno",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "733274e7d0d7ef22",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "5",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 5. Teste de Ataque com +3.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elemental-do-gelo-pequeno-atk-soco-1",
+          "bonusAtaque": 3,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!52943dfa0ebdd7c3.733274e7d0d7ef22"
+    },
+    {
+      "_id": "de57bf2422e7e38f",
+      "name": "Corpo de Gelo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 7",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Corpo de Gelo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corpo-de-gelo"
+        }
+      },
+      "_key": "!actors.items!52943dfa0ebdd7c3.de57bf2422e7e38f"
+    },
+    {
+      "_id": "a353018c5bddf824",
+      "name": "Imunidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 7",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!52943dfa0ebdd7c3.a353018c5bddf824"
+    },
+    {
+      "_id": "4f07d96dbd0d4731",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 7",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!52943dfa0ebdd7c3.4f07d96dbd0d4731"
+    },
+    {
+      "_id": "bac0d3af11429063",
+      "name": "Vulnerabilidade a Eletricidade",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 7",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Eletricidade</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-eletricidade"
+        }
+      },
+      "_key": "!actors.items!52943dfa0ebdd7c3.bac0d3af11429063"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elemental-do-gelo-pequeno",
+      "siteId": "elemental-do-gelo-pequeno",
+      "categoria": "Elemental",
+      "subcategoria": "Gelo",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!52943dfa0ebdd7c3"
+}

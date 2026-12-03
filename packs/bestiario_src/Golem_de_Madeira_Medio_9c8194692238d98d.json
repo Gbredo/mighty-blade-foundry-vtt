@@ -1,0 +1,343 @@
+{
+  "_id": "9c8194692238d98d",
+  "name": "Golem de Madeira Médio",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 7
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 1
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Constructo (Madeira)",
+      "categoria": "Constructo",
+      "subcategoria": "Madeira",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 3,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 13",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 3"
+      ],
+      "descricao": "Propriedades: RD 3",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": "<p>Propriedades: RD 3</p>"
+  },
+  "prototypeToken": {
+    "name": "Golem de Madeira Médio",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/magical/construct-gargoyle-stone-gray.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "8e1fa50328e66b41",
+      "name": "Galhos",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "5",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Galhos:</strong> Dano 5. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golem-de-madeira-medio-atk-galhos-1",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.8e1fa50328e66b41"
+    },
+    {
+      "_id": "3735224d432410f3",
+      "name": "Toco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "5",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Toco:</strong> Dano 5. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golem-de-madeira-medio-atk-toco-2",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.3735224d432410f3"
+    },
+    {
+      "_id": "c9c928a9244e4f17",
+      "name": "Flutuador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Flutuador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "flutuador"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.c9c928a9244e4f17"
+    },
+    {
+      "_id": "f73b5da9a0b6c54a",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.f73b5da9a0b6c54a"
+    },
+    {
+      "_id": "00d10e8bba389a0a",
+      "name": "Resistência a contusão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a contusão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-contusao"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.00d10e8bba389a0a"
+    },
+    {
+      "_id": "7a68e3d5bbf1334c",
+      "name": "Resistência a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-frio"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.7a68e3d5bbf1334c"
+    },
+    {
+      "_id": "9ee29a184c9f4deb",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.9ee29a184c9f4deb"
+    },
+    {
+      "_id": "6e4a4adf32ad49d5",
+      "name": "Vulnerabilidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 13",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!9c8194692238d98d.6e4a4adf32ad49d5"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "golem-de-madeira-medio",
+      "siteId": "golem-de-madeira-medio",
+      "categoria": "Constructo",
+      "subcategoria": "Madeira",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!9c8194692238d98d"
+}

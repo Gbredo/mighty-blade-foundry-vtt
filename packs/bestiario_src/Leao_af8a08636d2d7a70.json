@@ -1,0 +1,392 @@
+{
+  "_id": "af8a08636d2d7a70",
+  "name": "Leão",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 7
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 100,
+        "max": 100
+      },
+      "mana": {
+        "value": 100,
+        "max": 100
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Savana",
+      "espolio": "Juba do Leão, Couro Dourado, Presas de Predador",
+      "fonte": "Codex Monstrorum, pág. 94",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "O senhor das savanas de Tebryn. Caça em bandos e domina seu território com rugidos ensurdecedores.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 2,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>O senhor das savanas de Tebryn. Caça em bandos e domina seu território com rugidos ensurdecedores.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Leão",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "f7fb8355804755df",
+      "name": "Garra",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "16",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garra:</strong> Dano 16. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "leao-atk-garra-1",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.f7fb8355804755df"
+    },
+    {
+      "_id": "4593a1c4f621786c",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "18",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 18. Teste de Ataque com +7.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "leao-atk-mordida-2",
+          "bonusAtaque": 7,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.4593a1c4f621786c"
+    },
+    {
+      "_id": "eeed6c2107989e40",
+      "name": "Combate em Grupo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você ganha +1 nos testes de ataques corporais para cada aliado que esteja em combate corporal com o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-em-grupo"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.eeed6c2107989e40"
+    },
+    {
+      "_id": "a6387c5b23574874",
+      "name": "Estraçalhar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 35,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Nível 5, Brigão",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv2",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você salta sobre um alvo atacando com tudo o que tem! Faça um Encontrão realizando todos os seus possíveis ataques corporais (em geral dois socos/garradas/ataques com armas, dois chutes/ataques com cascos e uma cabeçada/mordida/marrada). Se você possuir Habilidades do tipo Característica que permitam mais ataques (como Reflexos Dracônicos) você pode realizar todos estes ataques.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "estracalhar"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.a6387c5b23574874"
+    },
+    {
+      "_id": "383b704e8a9220bb",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.383b704e8a9220bb"
+    },
+    {
+      "_id": "c02b76f8f8d72669",
+      "name": "Imobilizar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Se você for bem-sucedido em um ataque desarmado contra um alvo, além do dano normal do ataque você pode imediatamente realizar um teste para tentar Agarrar o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imobilizar"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.c02b76f8f8d72669"
+    },
+    {
+      "_id": "1dcdabe84fd3ce88",
+      "name": "Mordida Poderosa",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "mordida",
+            "dano": "Forca+4",
+            "tipoDano": "Corte"
+          }
+        ],
+        "description": "<p>Você pode usar seus dentes para fazer um ataque desarmado. O dano da sua mordida é igual a Força +4/Corte.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mordida-poderosa"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.1dcdabe84fd3ce88"
+    },
+    {
+      "_id": "38746f597afeda37",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.38746f597afeda37"
+    },
+    {
+      "_id": "dd9ef63bbbebba0a",
+      "name": "Sentidos Apurados",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Exceto Mahoks",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 94",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui sentidos treinados e extremamente apurados e aprendeu a confiar instintivamente no que eles captam. Você recebe +2 em todos os testes para perceber, procurar, observar, ouvir ou usar seus cinco sentidos e também em testes de Iniciativa.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Raças: Todas exceto Mahoks.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "sentidos-apurados"
+        }
+      },
+      "_key": "!actors.items!af8a08636d2d7a70.dd9ef63bbbebba0a"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "leao",
+      "siteId": "leao",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 2,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!af8a08636d2d7a70"
+}

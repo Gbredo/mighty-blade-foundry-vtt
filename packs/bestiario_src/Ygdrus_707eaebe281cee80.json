@@ -1,0 +1,221 @@
+{
+  "_id": "707eaebe281cee80",
+  "name": "Ygdrus",
+  "type": "npc",
+  "img": "icons/svg/cowled.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 12
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 5
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 240,
+        "max": 240
+      },
+      "mana": {
+        "value": 200,
+        "max": 200
+      }
+    },
+    "details": {
+      "tipo": "Humanoide (Mamífero)",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "tamanho": "Gigante",
+      "nivel": 4,
+      "ameacaNaoInformada": false,
+      "rd": 4,
+      "esquivaVoo": 0,
+      "habitat": "Florestas Antigas e Bosques Sagrados",
+      "espolio": "Madeira Viva, Seiva Milenar, Sementes de Ygdrus",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 41",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 4"
+      ],
+      "descricao": "O povo-árvore guardião das florestas primordiais de Cassiopéia. Pacíficos por natureza, tornam-se forças imparáveis da natureza se suas árvores forem ameaçadas.*\nPropriedades: RD 4",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -11,
+      "esquiva": 8,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 18,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>O povo-árvore guardião das florestas primordiais de Cassiopéia. Pacíficos por natureza, tornam-se forças imparáveis da natureza se suas árvores forem ameaçadas.*<br>Propriedades: RD 4</p>"
+  },
+  "prototypeToken": {
+    "name": "Ygdrus",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/cowled.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "4cbe7a42daaa303d",
+      "name": "Despertar Árvores",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 41",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Despertar Árvores</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "despertar-arvores"
+        }
+      },
+      "_key": "!actors.items!707eaebe281cee80.4cbe7a42daaa303d"
+    },
+    {
+      "_id": "d131a5fc0126da73",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 41",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!707eaebe281cee80.d131a5fc0126da73"
+    },
+    {
+      "_id": "6b675df8dc941dd7",
+      "name": "Vulnerabilidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 41",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!707eaebe281cee80.6b675df8dc941dd7"
+    },
+    {
+      "_id": "71fe35298ab2444d",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 41",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!707eaebe281cee80.71fe35298ab2444d"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "ygdrus",
+      "siteId": "ygdrus",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "ameaca": 4,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!707eaebe281cee80"
+}

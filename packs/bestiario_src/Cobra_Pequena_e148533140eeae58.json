@@ -1,0 +1,333 @@
+{
+  "_id": "e148533140eeae58",
+  "name": "Cobra Pequena",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Réptil, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 47",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Réptil), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 3,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Réptil), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Cobra Pequena",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "64dc397dad8fe8d7",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "2",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 2. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "cobra-pequena-atk-mordida-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.64dc397dad8fe8d7"
+    },
+    {
+      "_id": "a67b6f08978dcb08",
+      "name": "Abraço",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Abraço:</strong> Dano 4. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "cobra-pequena-atk-abraco-2",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.a67b6f08978dcb08"
+    },
+    {
+      "_id": "c815ab68681e4258",
+      "name": "Constritor",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 47",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de agarrar para constringir"
+          }
+        ],
+        "description": "<p>Você é muito eficiente em apertar seus oponentes em combate. Você recebe +2 em testes de agarrar e pode imediatamente realizar um teste de apertar depois de agarrar um alvo. Além disso, seu dano de apertar é aumentado em +2. Contato com Espíritos Habilidade (Característica) – Ação Mana: 5 Descrição: Você pode se comunicar com os espíritos que estejam próximos. Você é capaz de ouvir e ver qualquer espírito num raio de 20 metros. Esse efeito dura 10 minutos. Você pode gastar 10 Pontos de Mana enquanto estiver sob o efeito dessa Habilidade para ser capaz de tocar espíritos por 1 minuto.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "constritor"
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.c815ab68681e4258"
+    },
+    {
+      "_id": "d5771b1cf7cd8ba4",
+      "name": "Escamas Grossas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 47",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "bloqueio",
+            "valor": 2
+          },
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "esquiva",
+            "valor": 2
+          },
+          {
+            "tipo": "reducaoDano",
+            "valor": 2,
+            "contra": "qualquer fonte"
+          }
+        ],
+        "description": "<p>Suas escamas são particularmente resistentes e fortes. Você tem Defesa +2 e você reduz todo o dano que sofrer em 2, independente da fonte (esses bônus de Defesa e redução de dano contam como Armadura).</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escamas-grossas"
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.d5771b1cf7cd8ba4"
+    },
+    {
+      "_id": "85cd8e50a82335a4",
+      "name": "Furtivo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 47",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é particularmente discreto quando quer. Você pode rolar +1d6 quando fizer testes para se mover em silêncio, se esconder, camuflar, ou usar disfarces.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furtivo"
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.85cd8e50a82335a4"
+    },
+    {
+      "_id": "c14ae858076ab832",
+      "name": "Imobilizar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 47",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Se você for bem-sucedido em um ataque desarmado contra um alvo, além do dano normal do ataque você pode imediatamente realizar um teste para tentar Agarrar o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imobilizar"
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.c14ae858076ab832"
+    },
+    {
+      "_id": "de63b3bace58d422",
+      "name": "Serpentiforme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 47",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um corpo alongado, flexível e musculoso terminado em uma cauda muscular. Você recebe +2 em seus testes de correr, nadar, escalar e agarrar. Sua cauda pode ser usada para segurar objetos (mas não utilizá-los em combate) ou realizar ataques desarmados (Força/Contusão). Você não pode ser derrubado, mas não é capaz de cavalgar ou impulsionar seu corpo todo acima do chão. Sete Vidas Habilidade – Reação Descrição: Você consegue sobreviver a situações que seriam fatais para outras criaturas. Quando algum efeito fosse matá-lo de alguma forma – incluindo efeitos de petrificação, morte automática, falha em um teste de Vontade quando está Por um Fio – você imediatamente recupera todos os Pontos de Vida e perde permanentemente 1 ponto em seu Atributo mais alto – um Atributo pode ser reduzido até um mínimo de 2 dessa forma. Se tiver 2 ou mais Atributos no mesmo valor, você escolhe qual Atributo irá reduzir. Sexto Sentido Habilidade – Suporte Descrição: Você é capaz de sentir a presença de qualquer criatura dos tipos Amaldiçoado, Deva, Infernal, Espírito ou Morto- -vivo que se aproxime de você a uma distância em metros igual à sua Determinação.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "serpentiforme"
+        }
+      },
+      "_key": "!actors.items!e148533140eeae58.de63b3bace58d422"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "cobra-pequena",
+      "siteId": "cobra-pequena",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!e148533140eeae58"
+}

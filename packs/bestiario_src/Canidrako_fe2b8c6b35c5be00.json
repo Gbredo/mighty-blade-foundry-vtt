@@ -1,0 +1,157 @@
+{
+  "_id": "fe2b8c6b35c5be00",
+  "name": "Canidrako",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 30,
+        "max": 30
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Cavernas Vulcânicas e Desertos Rochosos",
+      "espolio": "Escamas de Canidrako, Glândula Ígnea",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 20",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Cão híbrido com traços de réptil dracônico. Cospe labaredas e ataca em matilhas vorazes.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -8,
+      "esquiva": 1,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Cão híbrido com traços de réptil dracônico. Cospe labaredas e ataca em matilhas vorazes.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Canidrako",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "adac2b1590a48386",
+      "name": "Sopro de Fogo 1",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 20",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Sopro de Fogo 1</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "sopro-de-fogo-1"
+        }
+      },
+      "_key": "!actors.items!fe2b8c6b35c5be00.adac2b1590a48386"
+    },
+    {
+      "_id": "6c44303c28264f67",
+      "name": "Imunidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 20",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!fe2b8c6b35c5be00.6c44303c28264f67"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "canidrako",
+      "siteId": "canidrako",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 1,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!fe2b8c6b35c5be00"
+}

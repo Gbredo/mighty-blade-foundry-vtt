@@ -1,0 +1,248 @@
+{
+  "_id": "d39d66dbaf6b3354",
+  "name": "Víbora",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 1
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 10,
+        "max": 10
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Pequeno",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Deserto, Floresta,",
+      "espolio": "Couro de Réptil, Glândula de Veneno",
+      "fonte": "Codex Monstrorum, pág. 135",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Réptil), nativa de Deserto, Floresta,. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Criatura do tipo Besta (Réptil), nativa de Deserto, Floresta,. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Víbora",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "b6b59ff34d5dbe1e",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "1",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "Cac",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 1. Teste de Ataque com +5.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vibora-atk-mordida-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!d39d66dbaf6b3354.b6b59ff34d5dbe1e"
+    },
+    {
+      "_id": "86a560278fb46c1e",
+      "name": "Ataque Preciso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 135",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Preciso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-preciso"
+        }
+      },
+      "_key": "!actors.items!d39d66dbaf6b3354.86a560278fb46c1e"
+    },
+    {
+      "_id": "06f4f223939736de",
+      "name": "Ataque Venenoso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 135",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Venenoso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-venenoso"
+        }
+      },
+      "_key": "!actors.items!d39d66dbaf6b3354.06f4f223939736de"
+    },
+    {
+      "_id": "b0d1ba9ae69a2b15",
+      "name": "Furtivo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 135",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é particularmente discreto quando quer. Você pode rolar +1d6 quando fizer testes para se mover em silêncio, se esconder, camuflar, ou usar disfarces.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furtivo"
+        }
+      },
+      "_key": "!actors.items!d39d66dbaf6b3354.b0d1ba9ae69a2b15"
+    },
+    {
+      "_id": "49ef1ef6be465eb7",
+      "name": "Serpentiforme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 135",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um corpo alongado, flexível e musculoso terminado em uma cauda muscular. Você recebe +2 em seus testes de correr, nadar, escalar e agarrar. Sua cauda pode ser usada para segurar objetos (mas não utilizá-los em combate) ou realizar ataques desarmados (Força/Contusão). Você não pode ser derrubado, mas não é capaz de cavalgar ou impulsionar seu corpo todo acima do chão. Sete Vidas Habilidade – Reação Descrição: Você consegue sobreviver a situações que seriam fatais para outras criaturas. Quando algum efeito fosse matá-lo de alguma forma – incluindo efeitos de petrificação, morte automática, falha em um teste de Vontade quando está Por um Fio – você imediatamente recupera todos os Pontos de Vida e perde permanentemente 1 ponto em seu Atributo mais alto – um Atributo pode ser reduzido até um mínimo de 2 dessa forma. Se tiver 2 ou mais Atributos no mesmo valor, você escolhe qual Atributo irá reduzir. Sexto Sentido Habilidade – Suporte Descrição: Você é capaz de sentir a presença de qualquer criatura dos tipos Amaldiçoado, Deva, Infernal, Espírito ou Morto- -vivo que se aproxime de você a uma distância em metros igual à sua Determinação.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "serpentiforme"
+        }
+      },
+      "_key": "!actors.items!d39d66dbaf6b3354.49ef1ef6be465eb7"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "vibora",
+      "siteId": "vibora",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!d39d66dbaf6b3354"
+}

@@ -1,0 +1,375 @@
+{
+  "_id": "4d48a3bf794f41c5",
+  "name": "Golem de Lama Grande",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 8
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 1
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 80,
+        "max": 80
+      },
+      "mana": {
+        "value": 80,
+        "max": 80
+      }
+    },
+    "details": {
+      "tipo": "Constructo (Lama)",
+      "categoria": "Constructo",
+      "subcategoria": "Lama",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 11",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -5,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Golem de Lama Grande",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/magical/construct-gargoyle-stone-gray.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "4fb92f4c66580e24",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 4. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golem-de-lama-grande-atk-soco-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.4fb92f4c66580e24"
+    },
+    {
+      "_id": "20bf22268c729d2a",
+      "name": "Arremesso de Lama",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Arremesso",
+        "propriedades": [
+          "+ Empurrar"
+        ],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Arremesso de Lama:</strong> Dano 4 (+ Empurrar). Teste de Ataque com +4. Efeito adicional: + Empurrar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golem-de-lama-grande-atk-arremesso-de-lama-2",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.20bf22268c729d2a"
+    },
+    {
+      "_id": "8aca357b7913831c",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.8aca357b7913831c"
+    },
+    {
+      "_id": "3a991e9caf07dcf2",
+      "name": "Empurrar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Empurrar</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "empurrar"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.3a991e9caf07dcf2"
+    },
+    {
+      "_id": "114bd61b745ecfc5",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.114bd61b745ecfc5"
+    },
+    {
+      "_id": "6613fbe500d0e0a9",
+      "name": "Resistência a Corte",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Corte</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-corte"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.6613fbe500d0e0a9"
+    },
+    {
+      "_id": "16150be6a066021d",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.16150be6a066021d"
+    },
+    {
+      "_id": "ed2df74e564b08d4",
+      "name": "Resistência a Contusão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Contusão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-contusao"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.ed2df74e564b08d4"
+    },
+    {
+      "_id": "05a4b6cc83ff0f8a",
+      "name": "Vapores Tóxicos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 11",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vapores Tóxicos</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vapores-toxicos"
+        }
+      },
+      "_key": "!actors.items!4d48a3bf794f41c5.05a4b6cc83ff0f8a"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "golem-de-lama-grande",
+      "siteId": "golem-de-lama-grande",
+      "categoria": "Constructo",
+      "subcategoria": "Lama",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!4d48a3bf794f41c5"
+}

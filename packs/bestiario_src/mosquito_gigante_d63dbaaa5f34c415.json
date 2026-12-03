@@ -1,0 +1,218 @@
+{
+  "_id": "d63dbaaa5f34c415",
+  "name": "mosquito gigante",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/ant-strength-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 30,
+        "max": 30
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Besta (Insectoide)",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Pântano",
+      "espolio": "Carapaça de Quitina, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 106",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Insectóide), nativa de Pântano. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 4,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Insectóide), nativa de Pântano. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "mosquito gigante",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/invertebrates/ant-strength-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "5066982d92a909ac",
+      "name": "Probóscide",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Probóscide:</strong> Dano 4. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mosquito-gigante-atk-proboscide-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!d63dbaaa5f34c415.5066982d92a909ac"
+    },
+    {
+      "_id": "34d71528d912fb9d",
+      "name": "Asas Leves",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 106",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Asas Leves</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-leves"
+        }
+      },
+      "_key": "!actors.items!d63dbaaa5f34c415.34d71528d912fb9d"
+    },
+    {
+      "_id": "caf1f3268f23b10e",
+      "name": "Falhas da Armadura",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 106",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você sabe como acertar ataques entre as frestas e falhas das armaduras do inimigo. Ignore sempre o bônus de Armadura da Defesa do oponente.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "falhas-da-armadura"
+        }
+      },
+      "_key": "!actors.items!d63dbaaa5f34c415.caf1f3268f23b10e"
+    },
+    {
+      "_id": "2f95f8f3cf582242",
+      "name": "Hematófago",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 106",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você se alimenta de sangue e possui várias características que o ajudam a identificar e atacar suas presas. Você consegue detectar criaturas de sangue quente dentro de um alcance em metros igual à sua Determinação, e contra essas criaturas você tem um bônus de +2 em todos os seus ataques. Além disso, sua saliva possui substâncias anticoagulantes e anestésicas, e criaturas adormecidas não são despertadas quando você as morde. Finalmente, quando morde uma criatura, você recupera uma quantidade de Pontos de Mana igual ao dano que causar – se seus Pontos de Mana estiverem no máximo, você passa a recuperar Pontos de Vida ao invés disso, numa quantidade igual à metade do dano de sua mordida (arredondado para cima).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "hematofago"
+        }
+      },
+      "_key": "!actors.items!d63dbaaa5f34c415.2f95f8f3cf582242"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "mosquito-gigante",
+      "siteId": "mosquito-gigante",
+      "categoria": "Besta",
+      "subcategoria": "Insectoide",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!d63dbaaa5f34c415"
+}

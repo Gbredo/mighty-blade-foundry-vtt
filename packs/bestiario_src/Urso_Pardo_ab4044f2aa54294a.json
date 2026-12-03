@@ -1,0 +1,355 @@
+{
+  "_id": "ab4044f2aa54294a",
+  "name": "Urso Pardo",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 9
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 80,
+        "max": 80
+      },
+      "mana": {
+        "value": 80,
+        "max": 80
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 129",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Urso Pardo",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "ffeef2d0595a47fa",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "16",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 16. Teste de Ataque com +9.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "urso-pardo-atk-mordida-1",
+          "bonusAtaque": 9,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.ffeef2d0595a47fa"
+    },
+    {
+      "_id": "ac314ff38743c94f",
+      "name": "Garra",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "13",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Garra:</strong> Dano 13. Teste de Ataque com +9.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "urso-pardo-atk-garra-2",
+          "bonusAtaque": 9,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.ac314ff38743c94f"
+    },
+    {
+      "_id": "6dc2e0bfa7a12cbf",
+      "name": "Abraço",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Ao acertar um alvo com dois ataques corporais no mesmo turno, você pode agarrar aquele alvo automaticamente.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "abraco"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.6dc2e0bfa7a12cbf"
+    },
+    {
+      "_id": "45dadd9c09b2db18",
+      "name": "Brigão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você está acostumado a combater desarmado. Você rola +1 em seus ataques desarmados e adiciona +2 os danos desses ataques.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "brigao"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.45dadd9c09b2db18"
+    },
+    {
+      "_id": "025f60157dd39dc3",
+      "name": "Couro Grosso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Couro Grosso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "couro-grosso"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.025f60157dd39dc3"
+    },
+    {
+      "_id": "09d214eefdaeb0ca",
+      "name": "Garras",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "garras",
+            "dano": "Forca+2",
+            "tipoDano": "Perfuracao"
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de escalar, agarrar e segurar"
+          }
+        ],
+        "description": "<p>Você treinou o uso de suas garras como ferramentas e armas. Você pode realizar ataques desarmados com suas garras, causando dano igual à Força+2/Perfuração. Suas garras também podem ser utilizadas para cortar cordas, panos e outros materiais com pouca dureza, e você recebe um bônus de +2 em seus testes de escalar, agarrar e segurar.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "garras"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.09d214eefdaeb0ca"
+    },
+    {
+      "_id": "7d1251132f837bcf",
+      "name": "Glutão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui uma curiosidade insaciável por comida, e já comeu um pouco de tudo – incluindo algumas coisas que não seriam consideradas comida. Você é imune a todos os venenos naturais ou mágicos que tenham que ser ingeridos para funcionar, todas as doenças naturais ou mágicas derivadas de alimentos e infecções de qualquer espécie. Além disso, você pode identificar comida estragada ou envenenada e efeitos de poções com apenas uma pequena amostra. Golpe Devastador 1 Habilidade (Técnica) – Ação Mana: 30 Descrição: Você pode fazer um ataque corporal que causa o dobro de dano, e se acertar, o alvo precisa vencer um confronto de Força (adicione a FN da arma que estiver usando no seu teste) contra você ou ficará Paralisado por um turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "glutao"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.7d1251132f837bcf"
+    },
+    {
+      "_id": "bbf0d42e8cbe9669",
+      "name": "Rugido do Predador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 25,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 129",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você emite um rugido amedrontador. Todos os oponentes que estiverem a até 10 metros à sua frente que tiverem uma Determinação menor do que a sua ficam Amedrontados por 1 turno.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Um oponente só é afetado por esta habilidade uma vez por combate. Este é um efeito de Medo.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "rugido-do-predador"
+        }
+      },
+      "_key": "!actors.items!ab4044f2aa54294a.bbf0d42e8cbe9669"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "urso-pardo",
+      "siteId": "urso-pardo",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!ab4044f2aa54294a"
+}

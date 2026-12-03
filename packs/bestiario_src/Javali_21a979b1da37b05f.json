@@ -1,0 +1,315 @@
+{
+  "_id": "21a979b1da37b05f",
+  "name": "Javali",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Floresta, Pântano, Planície,",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 86",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Floresta, Pântano, Planície,. Classificada como Ameaça 1.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 2,
+      "esquiva": 3,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Floresta, Pântano, Planície,. Classificada como Ameaça 1.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Javali",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "2da595143d4467a4",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "13",
+        "tipoDano": [
+          "Corte",
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 13. Teste de Ataque com +0.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "javali-atk-mordida-1",
+          "bonusAtaque": 0,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.2da595143d4467a4"
+    },
+    {
+      "_id": "c6576d12d5fd9739",
+      "name": "Couro Grosso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Couro Grosso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "couro-grosso"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.c6576d12d5fd9739"
+    },
+    {
+      "_id": "48feed7a396b4ae5",
+      "name": "Fúria de Batalha",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 30,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Todas exceto Aesires",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Quando você é ferido você é tomado por uma irrefreável fúria destrutiva, ficando neste estado até o final do combate – ou até ficar dois turnos sem atacar. Você precisa sofrer pelo menos 1 ponto de dano de qualquer fonte – inclusive auto-infligido – para que essa Habilidade possa ser ativada. Enquanto estiver em Fúria, você recebe Força +2 e fica imune a efeitos de Medo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furia-de-batalha"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.48feed7a396b4ae5"
+    },
+    {
+      "_id": "ac75526ed8055541",
+      "name": "Fúria Irrefreável",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Quando você está em fúria, não há como pará-lo! O bônus de Força de qualquer Habilidade de Fúria que você utilizar aumenta em +2 e enquanto você estiver sob um efeito de Fúria você fica imune a efeitos Mentais.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furia-irrefreavel"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.ac75526ed8055541"
+    },
+    {
+      "_id": "0dca2418ef7890cc",
+      "name": "Fúria Mortal",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Fúria Mortal</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "furia-mortal"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.0dca2418ef7890cc"
+    },
+    {
+      "_id": "944f9b13ea10e447",
+      "name": "Marfim",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um par (ou mais de um par) de presas extremamente agudas que permitem que seus ataques com suas presas causem dano por Perfuração ao invés de Corte ou Contusão (dependendo do tipo de dano normal do ataque) à sua escolha, além de causarem +3 de dano.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "marfim"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.944f9b13ea10e447"
+    },
+    {
+      "_id": "cb5be435c34c8ff7",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 86",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!21a979b1da37b05f.cb5be435c34c8ff7"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "javali",
+      "siteId": "javali",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!21a979b1da37b05f"
+}

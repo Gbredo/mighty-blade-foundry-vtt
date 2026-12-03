@@ -1,0 +1,410 @@
+{
+  "_id": "87448ecc664cd6f1",
+  "name": "Golem de Pedra Grande",
+  "type": "npc",
+  "img": "icons/creatures/magical/construct-gargoyle-stone-gray.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 11
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 1
+      },
+      "vontade": {
+        "value": 1
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 80,
+        "max": 80
+      },
+      "mana": {
+        "value": 80,
+        "max": 80
+      }
+    },
+    "details": {
+      "tipo": "Constructo (Pedra)",
+      "categoria": "Constructo",
+      "subcategoria": "Pedra",
+      "tamanho": "Grande",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 7,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 15",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 7"
+      ],
+      "descricao": "Propriedades: RD 7",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 4,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": "<p>Propriedades: RD 7</p>"
+  },
+  "prototypeToken": {
+    "name": "Golem de Pedra Grande",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/magical/construct-gargoyle-stone-gray.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "327b464c250ffa98",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "26",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 26. Teste de Ataque com +11.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golem-de-pedra-grande-atk-soco-1",
+          "bonusAtaque": 11,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.327b464c250ffa98"
+    },
+    {
+      "_id": "182a34e962ebb682",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.182a34e962ebb682"
+    },
+    {
+      "_id": "e4bf9d89077e4d25",
+      "name": "Corpo Mineral",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Corpo Mineral</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corpo-mineral"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.e4bf9d89077e4d25"
+    },
+    {
+      "_id": "897b81d311dd49cf",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.897b81d311dd49cf"
+    },
+    {
+      "_id": "c54d5fa4f8b156c1",
+      "name": "Resistência a Eletricidade",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Eletricidade</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-eletricidade"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.c54d5fa4f8b156c1"
+    },
+    {
+      "_id": "5888f53932ba17db",
+      "name": "Resistência a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-frio"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.5888f53932ba17db"
+    },
+    {
+      "_id": "297a70eb4d286d9c",
+      "name": "Resistência a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-fogo"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.297a70eb4d286d9c"
+    },
+    {
+      "_id": "e78b6474b8c1627b",
+      "name": "Resistência a Corte",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Corte</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-corte"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.e78b6474b8c1627b"
+    },
+    {
+      "_id": "e622c2b0dff72331",
+      "name": "Resistência a Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência a Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.e622c2b0dff72331"
+    },
+    {
+      "_id": "6054685b2255788f",
+      "name": "Vulnerabilidade à Contusão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 15",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade à Contusão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-contusao"
+        }
+      },
+      "_key": "!actors.items!87448ecc664cd6f1.6054685b2255788f"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "golem-de-pedra-grande",
+      "siteId": "golem-de-pedra-grande",
+      "categoria": "Constructo",
+      "subcategoria": "Pedra",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!87448ecc664cd6f1"
+}

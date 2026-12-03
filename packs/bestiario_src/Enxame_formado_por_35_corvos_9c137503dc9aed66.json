@@ -1,0 +1,317 @@
+{
+  "_id": "9c137503dc9aed66",
+  "name": "Enxame formado por 35 corvos",
+  "type": "npc",
+  "img": "icons/creatures/invertebrates/bee-simple-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 5
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 175,
+        "max": 175
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Besta (Enxame)",
+      "categoria": "Besta",
+      "subcategoria": "Enxame",
+      "tamanho": "Médio",
+      "nivel": 3,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Monstrorum, pág. 146",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": 9
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Enxame formado por 35 corvos",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/invertebrates/bee-simple-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "120646ff88f37709",
+      "name": "Bicada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "0-70",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Bicada:</strong> Dano 0-70. Teste de Ataque com +14.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "enxame-formado-por-35-corvos-atk-bicada-1",
+          "bonusAtaque": 14,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.120646ff88f37709"
+    },
+    {
+      "_id": "0432b40cf6c3d8ba",
+      "name": "Asas Pesadas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Asas) para Draganos",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "voo",
+            "velocidade": "dobro"
+          }
+        ],
+        "description": "<p>Você possui grandes asas e pode voar, precisando de um espaço igual à sua envergadura para pegar impulso antes de alçar voo. Quando estiver voando, você não pode parar no ar (mas pode planar) e seu deslocamento é o dobro de seu deslocamento normal.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: O dano de qualquer manobra de Encontrão usada em voo é duplicado (mas o dano da arma que você usar no Encontrão não é alterado, nem quaisquer outros possíveis efeitos do Encontrão).</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "asas-pesadas"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.0432b40cf6c3d8ba"
+    },
+    {
+      "_id": "6fe77cd4cd43a9eb",
+      "name": "Contato com Espíritos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 5,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode se comunicar com os espíritos que estejam próximos. Você é capaz de ouvir e ver qualquer espírito num raio de 20 metros. Esse efeito dura 10 minutos. Você pode gastar 10 Pontos de Mana enquanto estiver sob o efeito dessa Habilidade para ser capaz de tocar espíritos por 1 minuto.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "contato-com-espiritos"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.6fe77cd4cd43a9eb"
+    },
+    {
+      "_id": "84d18baf65e93dea",
+      "name": "Discernimento Limitado",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Discernimento Limitado</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "discernimento-limitado"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.84d18baf65e93dea"
+    },
+    {
+      "_id": "7e78d3aadc3c2d7d",
+      "name": "Resistência à Contusão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência à Contusão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-contusao"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.7e78d3aadc3c2d7d"
+    },
+    {
+      "_id": "fe45eb00db1d037a",
+      "name": "Resistência à Corte",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência à Corte</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-corte"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.fe45eb00db1d037a"
+    },
+    {
+      "_id": "99c04ed7031866c1",
+      "name": "Resistência à Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 146",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistência à Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!9c137503dc9aed66.99c04ed7031866c1"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "enxame-formado-por-35-corvos",
+      "siteId": "enxame-formado-por-35-corvos",
+      "categoria": "Besta",
+      "subcategoria": "Enxame",
+      "ameaca": 3,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!9c137503dc9aed66"
+}

@@ -1,0 +1,272 @@
+{
+  "_id": "ce2a4c8e1a5832ec",
+  "name": "Rena",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 45,
+        "max": 45
+      },
+      "mana": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Tundra, Ártico e Montanhas Geladas",
+      "espolio": "Couro de Besta, Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 74",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Tundra, Ártico e Montanhas Geladas. Classificada como Ameaça 0.*\nTemperamento: Sobrevivente\nDieta: Herbívora\nOrganização: Manada",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 0,
+      "determinacao": -1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Tundra, Ártico e Montanhas Geladas. Classificada como Ameaça 0.*<br>Temperamento: Sobrevivente<br>Dieta: Herbívora<br>Organização: Manada</p>"
+  },
+  "prototypeToken": {
+    "name": "Rena",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "18e698aff38fafeb",
+      "name": "Chifre",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Chifre:</strong> Dano 8. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "rena-atk-chifre-1",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!ce2a4c8e1a5832ec.18e698aff38fafeb"
+    },
+    {
+      "_id": "221d8377dc7d6cef",
+      "name": "Chifres Poderosos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Codex Monstrorum, pág. 74",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "ataqueNatural",
+            "parte": "chifres",
+            "dano": "Forca+4",
+            "tipoDano": "Contusao",
+            "efeitoAdicional": "Confronto de Força: falha → alvo cai e fica Atordoado por 1 turno"
+          }
+        ],
+        "description": "<p>Você pode desferir uma marrada poderosa com seus chifres, causando dano igual à Força +4/Contusão. Qualquer alvo atingido por um ataque feito com seus chifres precisa vencer um confronto de Força contra você ou será derrubado. Se o alvo for derrubado, ele ficará Atordoado por 1 turno.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: As fêmeas recebem a Habilidade Faro como Habilidade Automática ao invés desta.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "chifres-poderosos"
+        }
+      },
+      "_key": "!actors.items!ce2a4c8e1a5832ec.221d8377dc7d6cef"
+    },
+    {
+      "_id": "9020e0bf8806b7d2",
+      "name": "Patas com Cascos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Codex Monstrorum, pág. 74",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "correr, saltar ou desviar de obstáculos"
+          },
+          {
+            "tipo": "bonusDeslocamento",
+            "valor": 1
+          },
+          {
+            "tipo": "ataqueNatural",
+            "parte": "cascos",
+            "dano": "Forca+2",
+            "tipoDano": "Contusao"
+          }
+        ],
+        "description": "<p>Você possui fortes patas munidas de cascos resistentes. Você pode rolar +1d6 quando fizer testes de correr, saltar ou desviar de obstáculos, e seu Deslocamento é aumentado em 1. Além disso, se fizer ataques desarmados com seus cascos, seu dano será Força +2/Contusão.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "patas-com-cascos"
+        }
+      },
+      "_key": "!actors.items!ce2a4c8e1a5832ec.9020e0bf8806b7d2"
+    },
+    {
+      "_id": "7070957a80ad6172",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 74",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!ce2a4c8e1a5832ec.7070957a80ad6172"
+    },
+    {
+      "_id": "0720cc0af38ae670",
+      "name": "Resistência ao Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 74",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Isolamento térmico natural contra frio e nevascas.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistencia-ao-frio"
+        }
+      },
+      "_key": "!actors.items!ce2a4c8e1a5832ec.0720cc0af38ae670"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "rena",
+      "siteId": "rena",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!ce2a4c8e1a5832ec"
+}

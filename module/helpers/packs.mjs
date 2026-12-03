@@ -6,6 +6,7 @@ import {
   CANONICAL_HABILIDADES,
   CANONICAL_MAGIAS,
   CANONICAL_EQUIPAMENTOS,
+  CANONICAL_BESTIARIO,
   CANONICAL_DIARIOS,
 } from "../data/canonical-packs-data.mjs";
 
@@ -70,6 +71,7 @@ export async function buildCompendios() {
   const habPack = await getWritablePack("habilidades");
   const magPack = await getWritablePack("magias");
   const eqpPack = await getWritablePack("equipamentos");
+  const bestiarioPack = await getWritablePack("bestiario");
   const diariosPack = await getWritablePack("diarios");
 
   if (!racasPack || !classesPack || !habPack || !magPack || !eqpPack) {
@@ -77,7 +79,7 @@ export async function buildCompendios() {
     return;
   }
 
-  ui.notifications.info("⏳ Iniciando sincronização de 1.150+ itens canônicos e 67 diários com ilustrações...");
+  ui.notifications.info("⏳ Iniciando sincronização de itens canônicos, Bestiário completo e diários...");
 
   try {
     // 1. Limpar packs antigos
@@ -88,9 +90,10 @@ export async function buildCompendios() {
     await clearPack(habPack, Item);
     await clearPack(magPack, Item);
     await clearPack(eqpPack, Item);
+    if (bestiarioPack) await clearPack(bestiarioPack, Actor);
     if (diariosPack) await clearPack(diariosPack, JournalEntry);
 
-    // 2. Criar itens em lotes
+    // 2. Criar documentos em lotes
     await createInBatches(CANONICAL_RACAS, racasPack, Item);
     await createInBatches(CANONICAL_CLASSES, classesPack, Item);
     if (caminhosPack) await createInBatches(CANONICAL_CAMINHOS, caminhosPack, Item);
@@ -98,6 +101,9 @@ export async function buildCompendios() {
     await createInBatches(CANONICAL_HABILIDADES, habPack, Item);
     await createInBatches(CANONICAL_MAGIAS, magPack, Item);
     await createInBatches(CANONICAL_EQUIPAMENTOS, eqpPack, Item);
+    if (bestiarioPack && Array.isArray(CANONICAL_BESTIARIO)) {
+      await createInBatches(CANONICAL_BESTIARIO, bestiarioPack, Actor, 25);
+    }
     if (diariosPack) await createInBatches(CANONICAL_DIARIOS, diariosPack, JournalEntry);
 
     // 3. Re-travar os packs para proteger os dados canônicos
@@ -108,6 +114,7 @@ export async function buildCompendios() {
     await habPack.configure({ locked: true });
     await magPack.configure({ locked: true });
     await eqpPack.configure({ locked: true });
+    if (bestiarioPack) await bestiarioPack.configure({ locked: true });
     if (diariosPack) await diariosPack.configure({ locked: true });
 
     const total =
@@ -118,9 +125,10 @@ export async function buildCompendios() {
       CANONICAL_HABILIDADES.length +
       CANONICAL_MAGIAS.length +
       CANONICAL_EQUIPAMENTOS.length;
+    const totalMonstros = Array.isArray(CANONICAL_BESTIARIO) ? CANONICAL_BESTIARIO.length : 0;
 
     ui.notifications.info(
-      `🎉 Sucesso! ${total} itens e ${CANONICAL_DIARIOS.length} diários sincronizados com ilustrações oficiais!`
+      `🎉 Sucesso! ${total} itens, ${totalMonstros} monstros/criaturas e ${CANONICAL_DIARIOS.length} diários sincronizados!`
     );
   } catch (err) {
     console.error("MIGHTY BLADE: Erro ao reconstruir compêndios:", err);

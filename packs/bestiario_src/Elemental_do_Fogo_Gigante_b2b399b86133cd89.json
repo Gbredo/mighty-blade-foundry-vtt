@@ -1,0 +1,312 @@
+{
+  "_id": "b2b399b86133cd89",
+  "name": "Elemental do Fogo Gigante",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 7
+      },
+      "agilidade": {
+        "value": 8
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 7
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 50,
+        "max": 50
+      },
+      "mana": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "details": {
+      "tipo": "Elemental (Mamífero)",
+      "categoria": "Elemental",
+      "subcategoria": "Mamifero",
+      "tamanho": "Gigante",
+      "nivel": 3,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Vulcões e Câmaras de Magma",
+      "espolio": "Coração Vulcânico, Essência Ígnea Pura",
+      "fonte": "Codex Extra de Criaturas, pág. 5",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Torre ambulante de chamas e lava fervilhante capaz de derreter pedras e armas com sua mera aproximação.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -7,
+      "esquiva": -1,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +11"
+    },
+    "biography": "<p>Torre ambulante de chamas e lava fervilhante capaz de derreter pedras e armas com sua mera aproximação.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Elemental do Fogo Gigante",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "a402ccb0cf3f4f4a",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "14",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "Corporal",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 14. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elemental-do-fogo-gigante-atk-soco-1",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.a402ccb0cf3f4f4a"
+    },
+    {
+      "_id": "e76a6cf0370c58bd",
+      "name": "Aura Flamejante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Aura Flamejante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aura-flamejante"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.e76a6cf0370c58bd"
+    },
+    {
+      "_id": "0c5beae7508c36ff",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.0c5beae7508c36ff"
+    },
+    {
+      "_id": "6c6aaae808aeb5c3",
+      "name": "Imunidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.6c6aaae808aeb5c3"
+    },
+    {
+      "_id": "09a082aae360b0d8",
+      "name": "Língua de Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Língua de Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "lingua-de-fogo"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.09a082aae360b0d8"
+    },
+    {
+      "_id": "75513b4f7cf5cd0f",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.75513b4f7cf5cd0f"
+    },
+    {
+      "_id": "fa80fa82b4965a76",
+      "name": "Vulnerabilidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 5",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!b2b399b86133cd89.fa80fa82b4965a76"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elemental-do-fogo-gigante",
+      "siteId": "elemental-do-fogo-gigante",
+      "categoria": "Elemental",
+      "subcategoria": "Mamifero",
+      "ameaca": 3,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!b2b399b86133cd89"
+}

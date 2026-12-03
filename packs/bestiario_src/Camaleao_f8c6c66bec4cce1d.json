@@ -1,0 +1,248 @@
+{
+  "_id": "f8c6c66bec4cce1d",
+  "name": "Camaleão",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Miúdo",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Deserto, Floresta,",
+      "espolio": "Couro de Réptil",
+      "fonte": "Codex Monstrorum, pág. 34",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Réptil), nativa de Deserto, Floresta,. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 5,
+      "determinacao": -1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Réptil), nativa de Deserto, Floresta,. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Camaleão",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "ab0c54dcd2860963",
+      "name": "Língua",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "1",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Língua:</strong> Dano 1. Teste de Ataque com +2.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "camaleao-atk-lingua-1",
+          "bonusAtaque": 2,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!f8c6c66bec4cce1d.ab0c54dcd2860963"
+    },
+    {
+      "_id": "b5ec71239299cb29",
+      "name": "Ataque Preciso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 34",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Preciso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-preciso"
+        }
+      },
+      "_key": "!actors.items!f8c6c66bec4cce1d.b5ec71239299cb29"
+    },
+    {
+      "_id": "c1b30ab95450ed15",
+      "name": "Camaleão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 34",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Camaleão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "camaleao"
+        }
+      },
+      "_key": "!actors.items!f8c6c66bec4cce1d.c1b30ab95450ed15"
+    },
+    {
+      "_id": "ad562824f5e396fb",
+      "name": "Escalador Perfeito",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 34",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Escalador Perfeito</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escalador-perfeito"
+        }
+      },
+      "_key": "!actors.items!f8c6c66bec4cce1d.ad562824f5e396fb"
+    },
+    {
+      "_id": "a07876c2d0043e2d",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 34",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!f8c6c66bec4cce1d.a07876c2d0043e2d"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "camaleao",
+      "siteId": "camaleao",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!f8c6c66bec4cce1d"
+}

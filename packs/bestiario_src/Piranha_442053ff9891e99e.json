@@ -1,0 +1,190 @@
+{
+  "_id": "442053ff9891e99e",
+  "name": "Piranha",
+  "type": "npc",
+  "img": "icons/creatures/fish/deepsea-creature-glowing-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 0
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 2
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 5,
+        "max": 5
+      },
+      "mana": {
+        "value": 5,
+        "max": 5
+      }
+    },
+    "details": {
+      "tipo": "Besta (Peixe)",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "tamanho": "Miúdo",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Rio",
+      "espolio": "Carne de Peixe, Óleo Natural",
+      "fonte": "Codex Monstrorum, pág. 109",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Peixe), nativa de Rio. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 3,
+      "determinacao": 3
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Peixe), nativa de Rio. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Piranha",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/fish/deepsea-creature-glowing-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "426870d087494841",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "1",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 1. Teste de Ataque com +2.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "piranha-atk-mordida-1",
+          "bonusAtaque": 2,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!442053ff9891e99e.426870d087494841"
+    },
+    {
+      "_id": "93f6212aea28b07d",
+      "name": "Combate em Grupo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 109",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você ganha +1 nos testes de ataques corporais para cada aliado que esteja em combate corporal com o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-em-grupo"
+        }
+      },
+      "_key": "!actors.items!442053ff9891e99e.93f6212aea28b07d"
+    },
+    {
+      "_id": "e923b4c37d4854d4",
+      "name": "Membrana Nictitante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Olhos Dracônicos)",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 109",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de Percepção que envolvam a visão"
+          }
+        ],
+        "description": "<p>Seus olhos possuem uma segunda pálpebra que serve para manter seus olhos limpos e ampliar a visão. Você consegue enxergar normalmente no escuro e não é afetado por efeitos não mágicos que restrinjam a visão – como água lamacenta, fumaça, poeira, areia, chuva, etc. – e você também recebe +2 em todos os seus testes de Percepção que envolvam a visão.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "membrana-nictitante"
+        }
+      },
+      "_key": "!actors.items!442053ff9891e99e.e923b4c37d4854d4"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "piranha",
+      "siteId": "piranha",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!442053ff9891e99e"
+}

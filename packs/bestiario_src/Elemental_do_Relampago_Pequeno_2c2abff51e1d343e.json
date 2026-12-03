@@ -1,0 +1,312 @@
+{
+  "_id": "2c2abff51e1d343e",
+  "name": "Elemental do Relâmpago Pequeno",
+  "type": "npc",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 1
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 15,
+        "max": 15
+      },
+      "mana": {
+        "value": 15,
+        "max": 15
+      }
+    },
+    "details": {
+      "tipo": "Elemental (Relâmpago)",
+      "categoria": "Elemental",
+      "subcategoria": "Relampago",
+      "tamanho": "Pequeno",
+      "nivel": 0,
+      "ameacaNaoInformada": true,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "",
+      "espolio": "",
+      "fonte": "Codex Extra de Criaturas, pág. 9",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 1,
+      "determinacao": 5
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 0,
+      "corrida": 0,
+      "iniciativa": ""
+    },
+    "biography": ""
+  },
+  "prototypeToken": {
+    "name": "Elemental do Relâmpago Pequeno",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/aura.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "92141a1e7972464f",
+      "name": "Faísca",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "3",
+        "tipoDano": [
+          "Eletricidade"
+        ],
+        "fn": 0,
+        "alcance": "16 metros",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Faísca:</strong> Dano 3. Teste de Ataque com +3.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elemental-do-relampago-pequeno-atk-faisca-1",
+          "bonusAtaque": 3,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.92141a1e7972464f"
+    },
+    {
+      "_id": "6bfc460ba7b856ef",
+      "name": "Campo de Faíscas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Campo de Faíscas</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "campo-de-faiscas"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.6bfc460ba7b856ef"
+    },
+    {
+      "_id": "0b009a78cfbd0420",
+      "name": "Corisco",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Corisco</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corisco"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.0b009a78cfbd0420"
+    },
+    {
+      "_id": "9ecb93aae610fd44",
+      "name": "Imunidade a Eletricidade",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Eletricidade</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-eletricidade"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.9ecb93aae610fd44"
+    },
+    {
+      "_id": "a924102664149c5c",
+      "name": "Levitação Magnética",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Levitação Magnética</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "levitacao-magnetica"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.a924102664149c5c"
+    },
+    {
+      "_id": "100b2d20a7e35c30",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.100b2d20a7e35c30"
+    },
+    {
+      "_id": "410aab8eb2583a80",
+      "name": "Vulnerabilidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Extra de Criaturas, pág. 9",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!2c2abff51e1d343e.410aab8eb2583a80"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elemental-do-relampago-pequeno",
+      "siteId": "elemental-do-relampago-pequeno",
+      "categoria": "Elemental",
+      "subcategoria": "Relampago",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!2c2abff51e1d343e"
+}

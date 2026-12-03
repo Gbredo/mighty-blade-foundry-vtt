@@ -1,0 +1,368 @@
+{
+  "_id": "07e776241899ee5f",
+  "name": "Carcharom",
+  "type": "npc",
+  "img": "icons/creatures/fish/deepsea-creature-glowing-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 180,
+        "max": 180
+      },
+      "mana": {
+        "value": 90,
+        "max": 90
+      }
+    },
+    "details": {
+      "tipo": "Besta (Peixe)",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "tamanho": "Grande",
+      "nivel": 3,
+      "ameacaNaoInformada": false,
+      "rd": 3,
+      "esquivaVoo": 0,
+      "habitat": "Deserto, Mar e Rio",
+      "espolio": "Carne de Peixe, Óleo Natural, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 38",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 3"
+      ],
+      "descricao": "Criatura do tipo Besta (Peixe), nativa de Deserto, Mar e Rio. Classificada como Ameaça 3.*\nPropriedades: RD 3",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 2,
+      "determinacao": 3
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Criatura do tipo Besta (Peixe), nativa de Deserto, Mar e Rio. Classificada como Ameaça 3.*<br>Propriedades: RD 3</p>"
+  },
+  "prototypeToken": {
+    "name": "Carcharom",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/fish/deepsea-creature-glowing-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "adccca02bf158d10",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "22",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 22. Teste de Ataque com +8.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "carcharom-atk-mordida-1",
+          "bonusAtaque": 8,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.adccca02bf158d10"
+    },
+    {
+      "_id": "c79fb31eb7d85b8a",
+      "name": "Anfíbio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Barbatanas) para Draganos",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "resistir a venenos, doenças e exaustão"
+          }
+        ],
+        "description": "<p>Seu organismo é adaptado tanto para ambientes secos quanto subaquáticos. Você consegue respirar e se movimentar tanto sob quanto sobre a água sem penalidades ou risco de afogamento.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "anfibio"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.c79fb31eb7d85b8a"
+    },
+    {
+      "_id": "a35a17db59443a12",
+      "name": "Ataque Aleijador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 20,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça um ataque corpo-a-corpo ou à distância contra uma criatura viva. Além de receber o dano normal pelo ataque, o alvo fica com seu Deslocamento reduzido em 1 e sempre que se deslocar ou fizer um teste que envolva movimentação ou equilíbrio (como se equilibrar, saltar, nadar ou mover-se em silêncio) ele perde 10 Pontos de Vida.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Esse é um efeito de Sangramento.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-aleijador"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.a35a17db59443a12"
+    },
+    {
+      "_id": "3d3b58102da62c3e",
+      "name": "Ataque Esmagador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Esmagador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-esmagador"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.3d3b58102da62c3e"
+    },
+    {
+      "_id": "f868241eb6389e8e",
+      "name": "Enterrar-se",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Como uma ação de rodada completa, você pode se enterrar no solo, cobrindo seu corpo com o sedimento ao seu redor, até ficar com apenas o topo da cabeça de fora. O sedimento é solto o suficiente para permitir que você saia do buraco que escavou como uma ação livre, e enquanto se mantiver enterrado dessa forma, você recebe um bônus de +1d6 em seus testes de Camuflar-se. Escalador Perfeito Habilidade (Técnica) – Suporte Descrição: Você é capaz de escalar com total controle em qualquer direção e sobre qualquer superfície! Você consegue escalar qualquer tipo de material ou superfície (incluindo tetos) com seu Deslocamento normal (incluindo corrida), automaticamente. Em qualquer ocasião em que precise fazer um teste de Escalar, você recebe +2d6 no teste.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "enterrar-se"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.f868241eb6389e8e"
+    },
+    {
+      "_id": "81c8d9977b4c2f4d",
+      "name": "Escamas Grossas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "bloqueio",
+            "valor": 2
+          },
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "esquiva",
+            "valor": 2
+          },
+          {
+            "tipo": "reducaoDano",
+            "valor": 2,
+            "contra": "qualquer fonte"
+          }
+        ],
+        "description": "<p>Suas escamas são particularmente resistentes e fortes. Você tem Defesa +2 e você reduz todo o dano que sofrer em 2, independente da fonte (esses bônus de Defesa e redução de dano contam como Armadura).</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escamas-grossas"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.81c8d9977b4c2f4d"
+    },
+    {
+      "_id": "ca401c1c9064a6a2",
+      "name": "Escavador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode se mover sob o solo à metade da sua velocidade normal, cavando e deixando um túnel atrás de si. Você pode cavar através de pedra ou rocha sólida, mas sua velocidade nesse caso será sempre um oitavo de sua velocidade normal. Você pode cavar em terrenos instáveis – areia, pedregulhos ou outros tipos de solo soltos – mas nesse caso você não produz túneis – eles entram em colapso atrás de você. A profundidade máxima que você pode cavar, é igual a duas vezes a sua altura, e seus túneis terão sempre as dimensões do seu corpo – apesar de você poder cavar túneis adjacentes uns aos outros, para criar galerias maiores. Qualquer tentativa de rastreá-lo enquanto você cava tem a dificuldade aumentada em +4, mas se o personagem que o está rastreando encontrar um túnel que você cavou, ele recebe 1d6 extra em suas tentativas de rastrear.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escavador"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.ca401c1c9064a6a2"
+    },
+    {
+      "_id": "7eb0af80371f7911",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 38",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!07e776241899ee5f.7eb0af80371f7911"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "carcharom",
+      "siteId": "carcharom",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "ameaca": 3,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!07e776241899ee5f"
+}

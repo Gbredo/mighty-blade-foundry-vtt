@@ -1,0 +1,666 @@
+{
+  "_id": "59ebf010c7395eb4",
+  "name": "Grootslang",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 22
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 9
+      },
+      "vontade": {
+        "value": 10
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 600,
+        "max": 600
+      },
+      "mana": {
+        "value": 300,
+        "max": 300
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Colossal",
+      "nivel": 11,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Réptil, Glândula de Veneno, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 83",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Réptil), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 11.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 2,
+      "determinacao": 4
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Réptil), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 11.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Grootslang",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "c1444fdc0ec4b0c3",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "52",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 52. Teste de Ataque com +23.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "grootslang-atk-mordida-1",
+          "bonusAtaque": 23,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.c1444fdc0ec4b0c3"
+    },
+    {
+      "_id": "4a08ec7d8d9e4cd8",
+      "name": "Cauda",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "49",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Cauda:</strong> Dano 49. Teste de Ataque com +23.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "grootslang-atk-cauda-2",
+          "bonusAtaque": 23,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.4a08ec7d8d9e4cd8"
+    },
+    {
+      "_id": "f50c54f8caa3108a",
+      "name": "Pancada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "46",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Pancada:</strong> Dano 46. Teste de Ataque com +23.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "grootslang-atk-pancada-3",
+          "bonusAtaque": 23,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.f50c54f8caa3108a"
+    },
+    {
+      "_id": "60f2f39d0a1ae5de",
+      "name": "Atacar com a Cauda",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Atacar com a Cauda</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "atacar-com-a-cauda"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.60f2f39d0a1ae5de"
+    },
+    {
+      "_id": "d4dd716e87fe64fa",
+      "name": "Ataque Esmagador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Esmagador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-esmagador"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.d4dd716e87fe64fa"
+    },
+    {
+      "_id": "b1ed0d7065e5f923",
+      "name": "Brigão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você está acostumado a combater desarmado. Você rola +1 em seus ataques desarmados e adiciona +2 os danos desses ataques.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "brigao"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.b1ed0d7065e5f923"
+    },
+    {
+      "_id": "090b67efa45509f6",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.090b67efa45509f6"
+    },
+    {
+      "_id": "b4a6818ce7610c23",
+      "name": "Couro Grosso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Couro Grosso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "couro-grosso"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.b4a6818ce7610c23"
+    },
+    {
+      "_id": "62ba42401072533b",
+      "name": "Enterrar-se",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Como uma ação de rodada completa, você pode se enterrar no solo, cobrindo seu corpo com o sedimento ao seu redor, até ficar com apenas o topo da cabeça de fora. O sedimento é solto o suficiente para permitir que você saia do buraco que escavou como uma ação livre, e enquanto se mantiver enterrado dessa forma, você recebe um bônus de +1d6 em seus testes de Camuflar-se. Escalador Perfeito Habilidade (Técnica) – Suporte Descrição: Você é capaz de escalar com total controle em qualquer direção e sobre qualquer superfície! Você consegue escalar qualquer tipo de material ou superfície (incluindo tetos) com seu Deslocamento normal (incluindo corrida), automaticamente. Em qualquer ocasião em que precise fazer um teste de Escalar, você recebe +2d6 no teste.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "enterrar-se"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.62ba42401072533b"
+    },
+    {
+      "_id": "cd2b7e4bc9f49ea1",
+      "name": "Escavador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode se mover sob o solo à metade da sua velocidade normal, cavando e deixando um túnel atrás de si. Você pode cavar através de pedra ou rocha sólida, mas sua velocidade nesse caso será sempre um oitavo de sua velocidade normal. Você pode cavar em terrenos instáveis – areia, pedregulhos ou outros tipos de solo soltos – mas nesse caso você não produz túneis – eles entram em colapso atrás de você. A profundidade máxima que você pode cavar, é igual a duas vezes a sua altura, e seus túneis terão sempre as dimensões do seu corpo – apesar de você poder cavar túneis adjacentes uns aos outros, para criar galerias maiores. Qualquer tentativa de rastreá-lo enquanto você cava tem a dificuldade aumentada em +4, mas se o personagem que o está rastreando encontrar um túnel que você cavou, ele recebe 1d6 extra em suas tentativas de rastrear.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escavador"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.cd2b7e4bc9f49ea1"
+    },
+    {
+      "_id": "42fd78f01ece9d7c",
+      "name": "Esporões",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui esporões ósseos/quitinosos que podem ser usados como armas naturais. Os esporões causam dano igual à Força +3/Perfuração. Espinhos Defensivos Habilidade (Característica) – Suporte Descrição: Você possui esporões ósseos, quitinosos ou capilares que oferecem uma excelente proteção contra atacantes. Você tem Defesa +2 (este é um bônus de Armadura) e, sempre que uma criatura de tamanho maior do que você o atingir com um ataque desarmado (incluindo agarrões), ela sofre dano por perfuração dependendo do seu tamanho: 6 de dano se você for de tamanho miúdo, 8 de dano se você for pequeno, 12 de dano se você for Médio, 20 de dano se você for Grande ou Colossal.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "esporoes"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.42fd78f01ece9d7c"
+    },
+    {
+      "_id": "2cfe449b0068eae7",
+      "name": "Glutão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui uma curiosidade insaciável por comida, e já comeu um pouco de tudo – incluindo algumas coisas que não seriam consideradas comida. Você é imune a todos os venenos naturais ou mágicos que tenham que ser ingeridos para funcionar, todas as doenças naturais ou mágicas derivadas de alimentos e infecções de qualquer espécie. Além disso, você pode identificar comida estragada ou envenenada e efeitos de poções com apenas uma pequena amostra. Golpe Devastador 1 Habilidade (Técnica) – Ação Mana: 30 Descrição: Você pode fazer um ataque corporal que causa o dobro de dano, e se acertar, o alvo precisa vencer um confronto de Força (adicione a FN da arma que estiver usando no seu teste) contra você ou ficará Paralisado por um turno.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "glutao"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.2cfe449b0068eae7"
+    },
+    {
+      "_id": "14b0afa65ea67111",
+      "name": "Icnêumone",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é imune a efeitos de petrificação de qualquer espécie e todos os efeitos de gases (incluindo fumaça, vapores, neblina e venenos inalados).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "icneumone"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.14b0afa65ea67111"
+    },
+    {
+      "_id": "a4f158c0b353bc16",
+      "name": "Imunidade a Venenos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Venenos</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-venenos"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.a4f158c0b353bc16"
+    },
+    {
+      "_id": "ec3c0f8978fa01b2",
+      "name": "Manter no Chão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Manter no Chão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "manter-no-chao"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.ec3c0f8978fa01b2"
+    },
+    {
+      "_id": "e117f83a8fb868f7",
+      "name": "Membrana Nictitante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Características Dracônicas (Olhos Dracônicos)",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de Percepção que envolvam a visão"
+          }
+        ],
+        "description": "<p>Seus olhos possuem uma segunda pálpebra que serve para manter seus olhos limpos e ampliar a visão. Você consegue enxergar normalmente no escuro e não é afetado por efeitos não mágicos que restrinjam a visão – como água lamacenta, fumaça, poeira, areia, chuva, etc. – e você também recebe +2 em todos os seus testes de Percepção que envolvam a visão.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Especial: Você só pode selecionar essa Habilidade durante a criação do personagem.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "membrana-nictitante"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.e117f83a8fb868f7"
+    },
+    {
+      "_id": "f5c3d5a504a19483",
+      "name": "Serpentiforme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um corpo alongado, flexível e musculoso terminado em uma cauda muscular. Você recebe +2 em seus testes de correr, nadar, escalar e agarrar. Sua cauda pode ser usada para segurar objetos (mas não utilizá-los em combate) ou realizar ataques desarmados (Força/Contusão). Você não pode ser derrubado, mas não é capaz de cavalgar ou impulsionar seu corpo todo acima do chão. Sete Vidas Habilidade – Reação Descrição: Você consegue sobreviver a situações que seriam fatais para outras criaturas. Quando algum efeito fosse matá-lo de alguma forma – incluindo efeitos de petrificação, morte automática, falha em um teste de Vontade quando está Por um Fio – você imediatamente recupera todos os Pontos de Vida e perde permanentemente 1 ponto em seu Atributo mais alto – um Atributo pode ser reduzido até um mínimo de 2 dessa forma. Se tiver 2 ou mais Atributos no mesmo valor, você escolhe qual Atributo irá reduzir. Sexto Sentido Habilidade – Suporte Descrição: Você é capaz de sentir a presença de qualquer criatura dos tipos Amaldiçoado, Deva, Infernal, Espírito ou Morto- -vivo que se aproxime de você a uma distância em metros igual à sua Determinação.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "serpentiforme"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.f5c3d5a504a19483"
+    },
+    {
+      "_id": "684447ace28bad54",
+      "name": "Ver o Invisível",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 83",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ver o Invisível</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ver-o-invisivel"
+        }
+      },
+      "_key": "!actors.items!59ebf010c7395eb4.684447ace28bad54"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "grootslang",
+      "siteId": "grootslang",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 11,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!59ebf010c7395eb4"
+}

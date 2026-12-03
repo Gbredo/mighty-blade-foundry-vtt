@@ -1,0 +1,186 @@
+{
+  "_id": "5dc413481700e537",
+  "name": "Pronuspinax",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 13
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 140,
+        "max": 140
+      },
+      "mana": {
+        "value": 70,
+        "max": 70
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Planície e Savana",
+      "espolio": "Couro de Réptil, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 115",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Réptil), nativa de Planície e Savana. Classificada como Ameaça 2.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": -1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Réptil), nativa de Planície e Savana. Classificada como Ameaça 2.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Pronuspinax",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "a186b7f2ae88536b",
+      "name": "Patada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "26",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Patada:</strong> Dano 26. Teste de Ataque com +13.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "pronuspinax-atk-patada-1",
+          "bonusAtaque": 13,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!5dc413481700e537.a186b7f2ae88536b"
+    },
+    {
+      "_id": "dd9e1dd983582192",
+      "name": "Espinhos Defensivos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 115",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Espinhos Defensivos</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "espinhos-defensivos"
+        }
+      },
+      "_key": "!actors.items!5dc413481700e537.dd9e1dd983582192"
+    },
+    {
+      "_id": "8858e1d0d32f8749",
+      "name": "Paquiderme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 115",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Paquiderme</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "paquiderme"
+        }
+      },
+      "_key": "!actors.items!5dc413481700e537.8858e1d0d32f8749"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "pronuspinax",
+      "siteId": "pronuspinax",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 2,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!5dc413481700e537"
+}

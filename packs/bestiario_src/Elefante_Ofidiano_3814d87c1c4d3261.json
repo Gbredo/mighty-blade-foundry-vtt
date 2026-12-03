@@ -1,0 +1,312 @@
+{
+  "_id": "3814d87c1c4d3261",
+  "name": "Elefante Ofidiano",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 14
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 140,
+        "max": 140
+      },
+      "mana": {
+        "value": 70,
+        "max": 70
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 4,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 61",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 4.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 4.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Elefante Ofidiano",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "11c3eb27dd254a65",
+      "name": "Patada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "28",
+        "tipoDano": [
+          "Contusão",
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Patada:</strong> Dano 28. Teste de Ataque com +14.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elefante-ofidiano-atk-patada-1",
+          "bonusAtaque": 14,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.11c3eb27dd254a65"
+    },
+    {
+      "_id": "397ba03bb08ee666",
+      "name": "Tromba",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "14",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Tromba:</strong> Dano 14. Teste de Ataque com +14.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "elefante-ofidiano-atk-tromba-2",
+          "bonusAtaque": 14,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.397ba03bb08ee666"
+    },
+    {
+      "_id": "b2220580a94a3d70",
+      "name": "Ataque do Búfalo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 61",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça uma manobra de encontrão. Se acertar o ataque, além de causar o dano normal pelo encontrão, o alvo precisa vencer um teste de Força (Dificuldade igual à sua Determinação mais a FN da arma que estiver usando) ou será derrubado.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Alvos com o dobro do seu peso não são afetados.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-do-bufalo"
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.b2220580a94a3d70"
+    },
+    {
+      "_id": "fedfe8cf541ee486",
+      "name": "Atropelar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "Nível 5, Ataque do Búfalo",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv2",
+        "fonteLivro": "Codex Monstrorum, pág. 61",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Quando usar Ataque do Búfalo, se o alvo for derrubado ele sofre um dano adicional igual a 6/Contusão para cada 100 quilos de peso que você tiver.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "atropelar"
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.fedfe8cf541ee486"
+    },
+    {
+      "_id": "e518c24da7a3733b",
+      "name": "Combate Gigante",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 61",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Combate Gigante</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "combate-gigante"
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.e518c24da7a3733b"
+    },
+    {
+      "_id": "adecb09c33557dda",
+      "name": "Manter no Chão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 61",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Manter no Chão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "manter-no-chao"
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.adecb09c33557dda"
+    },
+    {
+      "_id": "d27e16c82422dc47",
+      "name": "Paquiderme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 61",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Paquiderme</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "paquiderme"
+        }
+      },
+      "_key": "!actors.items!3814d87c1c4d3261.d27e16c82422dc47"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "elefante-ofidiano",
+      "siteId": "elefante-ofidiano",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 4,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!3814d87c1c4d3261"
+}

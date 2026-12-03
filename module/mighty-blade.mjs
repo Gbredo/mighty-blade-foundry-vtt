@@ -236,14 +236,16 @@ Hooks.on("renderItemDirectory", (app, html) => {
 Hooks.once("ready", async () => {
   if (!game.user.isGM) return;
 
-  const LAST_PACKS_VERSION = "2.5.0-obsidian-ssot-acesso";
+  const LAST_PACKS_VERSION = "2.6.0-bestiario-completo";
   const racasPack = game.packs.get("mighty-blade.racas");
+  const bestiarioPack = game.packs.get("mighty-blade.bestiario");
   if (racasPack) {
     const index = await racasPack.getIndex();
+    const bestIndex = bestiarioPack ? await bestiarioPack.getIndex() : null;
     const storedVersion = localStorage.getItem("mb_packs_version");
 
-    // Verificar se o compêndio está vazio, se a versão mudou ou se possui mystery-man
-    let needsUpdate = index.size === 0 || storedVersion !== LAST_PACKS_VERSION;
+    // Verificar se o compêndio está vazio, se o bestiário está vazio, se a versão mudou ou se possui mystery-man
+    let needsUpdate = index.size === 0 || (bestIndex && bestIndex.size === 0) || storedVersion !== LAST_PACKS_VERSION;
     if (!needsUpdate && index.size > 0) {
       const firstEntry = index.contents[0];
       if (firstEntry && (firstEntry.img?.includes("mystery-man") || !firstEntry.img?.includes("forja"))) {
@@ -252,8 +254,8 @@ Hooks.once("ready", async () => {
     }
 
     if (needsUpdate) {
-      console.log("MIGHTY BLADE: Atualizando compêndios para versão 2.5.0 com SSOT Obsidian (habilidades.base) e Controle Estrito de Acesso...");
-      ui.notifications.info("Sincronizando 1.160+ itens canônicos do SSOT Obsidian (habilidades.base), Acesso por Classe/Raça/Caminho e 68 diários...");
+      console.log("MIGHTY BLADE: Atualizando compêndios para versão 2.6.0 com Bestiário Completo (Obsidian + Site)...");
+      ui.notifications.info("Sincronizando itens canônicos, Bestiário completo e diários de Lore...");
       await buildCompendios();
       localStorage.setItem("mb_packs_version", LAST_PACKS_VERSION);
     }

@@ -1,0 +1,247 @@
+{
+  "_id": "257f549b25272d4d",
+  "name": "Humano Guerreiro Zumbi",
+  "type": "npc",
+  "img": "icons/svg/bones.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 0
+      },
+      "vontade": {
+        "value": 0
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 20,
+        "max": 20
+      },
+      "mana": {
+        "value": 20,
+        "max": 20
+      }
+    },
+    "details": {
+      "tipo": "Morto-Vivo (Zumbi)",
+      "categoria": "MortoVivo",
+      "subcategoria": "Zumbi",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Cemitérios, Criptas e Campos de Batalha",
+      "espolio": "Pó de Túmulo, Espada Longa",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 76",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Guerreiro tombado em combate reerguido por feitiçaria necromântica para servir como sentinela silencioso.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -7,
+      "esquiva": 1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Guerreiro tombado em combate reerguido por feitiçaria necromântica para servir como sentinela silencioso.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Humano Guerreiro Zumbi",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/bones.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "8497de15b89084ab",
+      "name": "Soco",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Soco:</strong> Dano 4. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "humano-guerreiro-zumbi-atk-soco-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!257f549b25272d4d.8497de15b89084ab"
+    },
+    {
+      "_id": "28300d191e979a2e",
+      "name": "Espada Longa",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "10",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Espada Longa:</strong> Dano 10. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "humano-guerreiro-zumbi-atk-espada-longa-2",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!257f549b25272d4d.28300d191e979a2e"
+    },
+    {
+      "_id": "8c8628c2982f2a8c",
+      "name": "Imunidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 76",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!257f549b25272d4d.8c8628c2982f2a8c"
+    },
+    {
+      "_id": "d36a4f526a9a536c",
+      "name": "Mente Vazia",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 76",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Vazia</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-vazia"
+        }
+      },
+      "_key": "!actors.items!257f549b25272d4d.d36a4f526a9a536c"
+    },
+    {
+      "_id": "def4bb65a74915f8",
+      "name": "Corpo Amórfico",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 76",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Corpo Amórfico</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "corpo-amorfico"
+        }
+      },
+      "_key": "!actors.items!257f549b25272d4d.def4bb65a74915f8"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "humano-guerreiro-zumbi",
+      "siteId": "humano-guerreiro-zumbi",
+      "categoria": "MortoVivo",
+      "subcategoria": "Zumbi",
+      "ameaca": 1,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!257f549b25272d4d"
+}

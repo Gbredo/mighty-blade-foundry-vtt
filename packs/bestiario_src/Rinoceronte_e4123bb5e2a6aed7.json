@@ -1,0 +1,311 @@
+{
+  "_id": "e4123bb5e2a6aed7",
+  "name": "Rinoceronte",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 11
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 100,
+        "max": 100
+      },
+      "mana": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 3,
+      "ameacaNaoInformada": false,
+      "rd": 4,
+      "esquivaVoo": 0,
+      "habitat": "Savana",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 120",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 4"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Savana. Classificada como Ameaça 3.*\nPropriedades: RD 4",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": -1,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Savana. Classificada como Ameaça 3.*<br>Propriedades: RD 4</p>"
+  },
+  "prototypeToken": {
+    "name": "Rinoceronte",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "8521235657db5079",
+      "name": "Chifrada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "26",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Chifrada:</strong> Dano 26. Teste de Ataque com +11.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "rinoceronte-atk-chifrada-1",
+          "bonusAtaque": 11,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.8521235657db5079"
+    },
+    {
+      "_id": "5c12044eaa3c2004",
+      "name": "Pancada",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "22",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Pancada:</strong> Dano 22. Teste de Ataque com +11.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "rinoceronte-atk-pancada-2",
+          "bonusAtaque": 11,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.5c12044eaa3c2004"
+    },
+    {
+      "_id": "95d2b75030717984",
+      "name": "Alicórnio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 120",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você possui um chifre aguçado, com o qual pode desferir ataques. Seu chifre causa dano igual à Força +4/Perfuração. Se usar o chifre em um ataque de Encontrão, o dano do chifre é dobrado (+8 ao invés de +4).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "alicornio"
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.95d2b75030717984"
+    },
+    {
+      "_id": "77e8bccabee58ba9",
+      "name": "Ataque do Búfalo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 120",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Faça uma manobra de encontrão. Se acertar o ataque, além de causar o dano normal pelo encontrão, o alvo precisa vencer um teste de Força (Dificuldade igual à sua Determinação mais a FN da arma que estiver usando) ou será derrubado.</p><div class=\"mb-regras-adicionais\" style=\"margin-top:8px;padding-top:6px;border-top:1px solid rgba(255,255,255,0.1);\"><p><strong>Regras Adicionais:</strong> Alvos com o dobro do seu peso não são afetados.</p></div>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-do-bufalo"
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.77e8bccabee58ba9"
+    },
+    {
+      "_id": "cca60e3fa49cacb3",
+      "name": "Couro Grosso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 120",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Couro Grosso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "couro-grosso"
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.cca60e3fa49cacb3"
+    },
+    {
+      "_id": "2c807b4fddfc51b4",
+      "name": "Manter no Chão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 120",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Manter no Chão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "manter-no-chao"
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.2c807b4fddfc51b4"
+    },
+    {
+      "_id": "2e6104868845154d",
+      "name": "Paquiderme",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 120",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Paquiderme</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "paquiderme"
+        }
+      },
+      "_key": "!actors.items!e4123bb5e2a6aed7.2e6104868845154d"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "rinoceronte",
+      "siteId": "rinoceronte",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 3,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!e4123bb5e2a6aed7"
+}

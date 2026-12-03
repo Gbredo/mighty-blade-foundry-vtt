@@ -1,0 +1,155 @@
+{
+  "_id": "acb0268e5a85f33b",
+  "name": "Gorila",
+  "type": "npc",
+  "img": "icons/svg/cowled.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Humanoide (Mamífero)",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 1,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Selvas e Florestas Tropicais",
+      "espolio": "Pele de Gorila, Carne de Caça",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 12",
+      "origem": "adaptado-2e",
+      "propriedades": [],
+      "descricao": "Primatas maciços e territoriais que habitam as profundezas das selvas tebrynianas. Protegem ferozmente seu bando com socos esmagadores.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -8,
+      "esquiva": 3,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Primatas maciços e territoriais que habitam as profundezas das selvas tebrynianas. Protegem ferozmente seu bando com socos esmagadores.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Gorila",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/cowled.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "69e6f6e2df367988",
+      "name": "Golpe Devastador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 12",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Golpe Devastador</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "golpe-devastador"
+        }
+      },
+      "_key": "!actors.items!acb0268e5a85f33b.69e6f6e2df367988"
+    },
+    {
+      "_id": "7b3a4551641c6e82",
+      "name": "Escalar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 12",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Escalar</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escalar"
+        }
+      },
+      "_key": "!actors.items!acb0268e5a85f33b.7b3a4551641c6e82"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "gorila",
+      "siteId": "gorila",
+      "categoria": "Humanoide",
+      "subcategoria": "Mamifero",
+      "ameaca": 1,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!acb0268e5a85f33b"
+}

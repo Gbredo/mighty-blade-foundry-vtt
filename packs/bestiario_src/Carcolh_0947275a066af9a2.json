@@ -1,0 +1,279 @@
+{
+  "_id": "0947275a066af9a2",
+  "name": "Carcolh",
+  "type": "npc",
+  "img": "icons/creatures/tentacles/tentacle-earth-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 12
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 7
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 300,
+        "max": 300
+      },
+      "mana": {
+        "value": 100,
+        "max": 100
+      }
+    },
+    "details": {
+      "tipo": "Besta (Verme)",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "tamanho": "Colossal",
+      "nivel": 7,
+      "ameacaNaoInformada": false,
+      "rd": 4,
+      "esquivaVoo": 0,
+      "habitat": "Montanha e Subterrâneo",
+      "espolio": "Carne Comestível, Glândula de Veneno, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 40",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 4"
+      ],
+      "descricao": "Criatura do tipo Besta (Verme), nativa de Montanha e Subterrâneo. Classificada como Ameaça 7.*\nPropriedades: RD 4",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 5,
+      "determinacao": 1
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Verme), nativa de Montanha e Subterrâneo. Classificada como Ameaça 7.*<br>Propriedades: RD 4</p>"
+  },
+  "prototypeToken": {
+    "name": "Carcolh",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 3,
+    "height": 3,
+    "texture": {
+      "src": "icons/creatures/tentacles/tentacle-earth-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "fb797f70f4d021ef",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "24",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 24. Teste de Ataque com +12.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "carcolh-atk-mordida-1",
+          "bonusAtaque": 12,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.fb797f70f4d021ef"
+    },
+    {
+      "_id": "306eaed46114ccf7",
+      "name": "Tentáculos",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "14",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Tentáculos:</strong> Dano 14. Teste de Ataque com +12.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "carcolh-atk-tentaculos-2",
+          "bonusAtaque": 12,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.306eaed46114ccf7"
+    },
+    {
+      "_id": "94f690e4831355fa",
+      "name": "Ataque Venenoso",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 40",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ataque Venenoso</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ataque-venenoso"
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.94f690e4831355fa"
+    },
+    {
+      "_id": "a9cda0f703af6743",
+      "name": "Ecolocalização",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 40",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é capaz de detectar objetos e animais por meio de ecos de sons que você produz. Você pode identificar o tamanho, formato e velocidade aproximada de criaturas e objetos num raio igual à 5 vezes sua Inteligência em metros, mas quando estiver se guiando apenas por sonar você não é capaz de distinguir detalhes específicos (como cores, inscrições ou fisionomias), além disso objetos translúcidos ou transparentes são completamente opacos ao sonar. Você só é considerado cego se, além da sua visão, sua audição ou capacidade de fala também for anulada de alguma forma.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ecolocalizacao"
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.a9cda0f703af6743"
+    },
+    {
+      "_id": "7858b4007a0bb5ba",
+      "name": "Espinhos Defensivos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 40",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Espinhos Defensivos</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "espinhos-defensivos"
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.7858b4007a0bb5ba"
+    },
+    {
+      "_id": "bb39dbc5d90ca263",
+      "name": "Placas Quitinosas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 40",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Placas Quitinosas</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "placas-quitinosas"
+        }
+      },
+      "_key": "!actors.items!0947275a066af9a2.bb39dbc5d90ca263"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "carcolh",
+      "siteId": "carcolh",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "ameaca": 7,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!0947275a066af9a2"
+}

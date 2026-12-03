@@ -43,10 +43,11 @@
     { "name": "habilidades",  "label": "Habilidades",  "path": "packs/habilidades",  "type": "Item",         "system": "mighty-blade", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
     { "name": "magias",       "label": "Magias",       "path": "packs/magias",       "type": "Item",         "system": "mighty-blade", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
     { "name": "equipamentos", "label": "Equipamentos", "path": "packs/equipamentos", "type": "Item",         "system": "mighty-blade", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } },
+    { "name": "bestiario",    "label": "Bestiário & Monstros", "path": "packs/bestiario", "type": "Actor",    "system": "mighty-blade", "ownership": { "PLAYER": "LIMITED", "ASSISTANT": "OWNER" } },
     { "name": "diarios",      "label": "Diários & Lore", "path": "packs/diarios",    "type": "JournalEntry", "system": "mighty-blade", "ownership": { "PLAYER": "OBSERVER", "ASSISTANT": "OWNER" } }
   ],
   "packFolders": [
-    { "name": "Mighty Blade", "sorting": "m", "packs": ["racas", "classes", "caminhos", "organizacoes", "habilidades", "magias", "equipamentos", "diarios"] }
+    { "name": "Mighty Blade", "sorting": "m", "packs": ["racas", "classes", "caminhos", "organizacoes", "habilidades", "magias", "equipamentos", "bestiario", "diarios"] }
   ],
   "socket": false,
   "manifest": "https://raw.githubusercontent.com/Gbredo/mighty-blade-foundry-vtt/main/system.json",

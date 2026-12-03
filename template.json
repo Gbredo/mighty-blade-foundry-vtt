@@ -62,8 +62,25 @@
         "vida": { "value": 10, "max": 10 },
         "mana": { "value": 0, "max": 0 }
       },
-      "details": { "tipo": "", "nivel": 1, "descricao": "", "aflicoes": [] },
-      "defesasBonus": { "bloqueio": 0, "esquiva": 0, "determinacao": 0 }
+      "details": {
+        "tipo": "",
+        "categoria": "",
+        "subcategoria": "",
+        "tamanho": "",
+        "nivel": 1,
+        "ameacaNaoInformada": false,
+        "rd": 0,
+        "esquivaVoo": 0,
+        "habitat": "",
+        "espolio": "",
+        "fonte": "",
+        "origem": "",
+        "propriedades": [],
+        "descricao": "",
+        "aflicoes": []
+      },
+      "defesasBonus": { "bloqueio": 0, "esquiva": 0, "determinacao": 0 },
+      "movimentacaoOverride": { "deslocamento": 0, "corrida": 0, "iniciativa": "" }
     }
   },
   "Item": {

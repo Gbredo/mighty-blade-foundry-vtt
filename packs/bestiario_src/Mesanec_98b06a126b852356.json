@@ -1,0 +1,331 @@
+{
+  "_id": "98b06a126b852356",
+  "name": "Mesanec",
+  "type": "npc",
+  "img": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 6
+      },
+      "agilidade": {
+        "value": 2
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 40,
+        "max": 40
+      }
+    },
+    "details": {
+      "tipo": "Besta (Mamífero)",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Montanha e Subterrâneo",
+      "espolio": "Couro de Besta, Carne Comestível, Placas Rígidas",
+      "fonte": "Codex Monstrorum, pág. 102",
+      "origem": "oficial-3e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Criatura do tipo Besta (Mamífero), nativa de Montanha e Subterrâneo. Classificada como Ameaça 0.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 5,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 3,
+      "corrida": 12,
+      "iniciativa": "2d6 +2"
+    },
+    "biography": "<p>Criatura do tipo Besta (Mamífero), nativa de Montanha e Subterrâneo. Classificada como Ameaça 0.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Mesanec",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/claws/claw-bear-paw-swipe-brown.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "de222daee6ed127a",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "8",
+        "tipoDano": [
+          "Contusão"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 8. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mesanec-atk-mordida-1",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.de222daee6ed127a"
+    },
+    {
+      "_id": "8d29948218a29767",
+      "name": "Escavador",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode se mover sob o solo à metade da sua velocidade normal, cavando e deixando um túnel atrás de si. Você pode cavar através de pedra ou rocha sólida, mas sua velocidade nesse caso será sempre um oitavo de sua velocidade normal. Você pode cavar em terrenos instáveis – areia, pedregulhos ou outros tipos de solo soltos – mas nesse caso você não produz túneis – eles entram em colapso atrás de você. A profundidade máxima que você pode cavar, é igual a duas vezes a sua altura, e seus túneis terão sempre as dimensões do seu corpo – apesar de você poder cavar túneis adjacentes uns aos outros, para criar galerias maiores. Qualquer tentativa de rastreá-lo enquanto você cava tem a dificuldade aumentada em +4, mas se o personagem que o está rastreando encontrar um túnel que você cavou, ele recebe 1d6 extra em suas tentativas de rastrear.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "escavador"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.8d29948218a29767"
+    },
+    {
+      "_id": "fd71c0a35cd3c953",
+      "name": "Icnêumone",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você é imune a efeitos de petrificação de qualquer espécie e todos os efeitos de gases (incluindo fumaça, vapores, neblina e venenos inalados).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "icneumone"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.fd71c0a35cd3c953"
+    },
+    {
+      "_id": "663b68bb18a54a1e",
+      "name": "Nascido nas Montanhas",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes em ambientes rochosos e minerais"
+          }
+        ],
+        "description": "<p>Você nasceu ou passou grande parte da sua vida em ambientes montanhosos. Você recebe +2 em seus testes ligados a locais rochosos e montanhosos – como escalar rocha (nua ou trabalhada), percepção e sobrevivência em áreas montanhosas, identificar animais dessas regiões, avaliar formações rochosas e pedras brutas ou trabalhadas (incluindo construções de pedra e pedras preciosas) e para trabalhar em pedra – seja artesanato, alvenaria ou joalheria.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "nascido-nas-montanhas"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.663b68bb18a54a1e"
+    },
+    {
+      "_id": "8dfbbf532bbf929e",
+      "name": "Pele de Pedra",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Automática",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDefesa",
+            "defesa": "esquiva",
+            "valor": 4
+          },
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "evitar queda, resistir a venenos/doenças, empurrar/segurar peso"
+          }
+        ],
+        "description": "<p>Sua pele é composta por uma grossa camada de rocha que o tornam extremamente resistente e pesado. Você recebe +1d6 em todos os seus testes para evitar ser derrubado, resistir à doenças e venenos, empurrar ou segurar peso, mas é considerado Inapto em testes de escalar, saltar, correr ou se mover com agilidade. Você precisa de um turno inteiro para se levantar, ao invés de uma ação de movimento e para você é impossível nadar. Você não possui o sentido do tato, mas não sente desconforto por ambientes com condições climáticas hostis. Seus ataques desarmados causam dano igual a Força +2/Contusão e você tem Defesa +4 (Esse bônus de Defesa conta como Armadura). Além disso, sua pele tem as características de uma armadura Pesada, mas a conformação única da sua pele o impede de usar armaduras, e qualquer roupa precisa ser feita sob medida para você, custando duas vezes mais que o normal.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "pele-de-pedra"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.8dfbbf532bbf929e"
+    },
+    {
+      "_id": "eb49c6d0e930a10c",
+      "name": "Quadrúpede",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você usa quatro membros para locomoção por terra. Sua carga é calculada como se você tivesse duas vezes a sua Força normal, seu deslocamento é calculado como se você tivesse duas vezes sua Agilidade normal e você pode rolar +1d6 quando fizer testes de correr, saltar ou evitar ser derrubado e empurrado/puxado.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "quadrupede"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.eb49c6d0e930a10c"
+    },
+    {
+      "_id": "f2bb657bbce339b3",
+      "name": "Resistente à Perfuração",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 102",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Resistente à Perfuração</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "resistente-a-perfuracao"
+        }
+      },
+      "_key": "!actors.items!98b06a126b852356.f2bb657bbce339b3"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "mesanec",
+      "siteId": "mesanec",
+      "categoria": "Besta",
+      "subcategoria": "Mamifero",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!98b06a126b852356"
+}

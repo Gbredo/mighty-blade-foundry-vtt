@@ -1,4 +1,10 @@
 {
+  "TYPES": {
+    "Actor": {
+      "character": "Personagem (PJ)",
+      "npc": "Monstro / Criatura / NPC"
+    }
+  },
   "MB.Forca": "Força",
   "MB.Agilidade": "Agilidade",
   "MB.Inteligencia": "Inteligência",

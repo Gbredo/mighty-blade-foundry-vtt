@@ -1,0 +1,481 @@
+{
+  "_id": "97d28c1e7a4fb98a",
+  "name": "Polvo Vampiro",
+  "type": "npc",
+  "img": "icons/creatures/tentacles/tentacle-earth-green.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 4
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 50,
+        "max": 50
+      },
+      "mana": {
+        "value": 50,
+        "max": 50
+      }
+    },
+    "details": {
+      "tipo": "Besta (Verme)",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "tamanho": "Médio",
+      "nivel": 0,
+      "ameacaNaoInformada": false,
+      "rd": 0,
+      "esquivaVoo": 0,
+      "habitat": "Florestas e Planícies",
+      "espolio": "Carne Comestível",
+      "fonte": "Codex Monstrorum, pág. 113",
+      "origem": "oficial-3e",
+      "propriedades": [],
+      "descricao": "Criatura do tipo Besta (Verme), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": 0,
+      "esquiva": 1,
+      "determinacao": 0
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 4.5,
+      "corrida": 18,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>Criatura do tipo Besta (Verme), nativa de regiões selvagens de Cassiopéia. Classificada como Ameaça 0.*</p>"
+  },
+  "prototypeToken": {
+    "name": "Polvo Vampiro",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/tentacles/tentacle-earth-green.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "b0ffaf259f71d628",
+      "name": "Tentáculos",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "4",
+        "tipoDano": [
+          "Perfuração"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Tentáculos:</strong> Dano 4. Teste de Ataque com +4.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "polvo-vampiro-atk-tentaculos-1",
+          "bonusAtaque": 4,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.b0ffaf259f71d628"
+    },
+    {
+      "_id": "9efc22ccf10ac57a",
+      "name": "Bico",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "6",
+        "tipoDano": [
+          "Corte"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Bico:</strong> Dano 6. Teste de Ataque com +6.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "polvo-vampiro-atk-bico-2",
+          "bonusAtaque": 6,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.9efc22ccf10ac57a"
+    },
+    {
+      "_id": "1f7f84774a6d597d",
+      "name": "Bico",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Sua boca é protegida por uma resistente – e afiada! – protusão de osso e queratina. Você pode realizar ataques desarmados com sua boca, causando dano igual à Força +2/Corte e +2 no seu teste de ataque.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "bico"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.1f7f84774a6d597d"
+    },
+    {
+      "_id": "c5d702745c62f1eb",
+      "name": "Caleidoscópico",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Caleidoscópico</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "caleidoscopico"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.c5d702745c62f1eb"
+    },
+    {
+      "_id": "665aca8a27d0f67d",
+      "name": "Camaleão",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "acao",
+        "categoria": "tecnica",
+        "custo": 10,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Camaleão</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "camaleao"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.665aca8a27d0f67d"
+    },
+    {
+      "_id": "10bee0ff7236663a",
+      "name": "Constritor",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "testes de agarrar para constringir"
+          }
+        ],
+        "description": "<p>Você é muito eficiente em apertar seus oponentes em combate. Você recebe +2 em testes de agarrar e pode imediatamente realizar um teste de apertar depois de agarrar um alvo. Além disso, seu dano de apertar é aumentado em +2. Contato com Espíritos Habilidade (Característica) – Ação Mana: 5 Descrição: Você pode se comunicar com os espíritos que estejam próximos. Você é capaz de ouvir e ver qualquer espírito num raio de 20 metros. Esse efeito dura 10 minutos. Você pode gastar 10 Pontos de Mana enquanto estiver sob o efeito dessa Habilidade para ser capaz de tocar espíritos por 1 minuto.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "constritor"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.10bee0ff7236663a"
+    },
+    {
+      "_id": "49d4e64473df4cc0",
+      "name": "Flexível",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 2,
+            "contexto": "correr, escalar, equilibrar e escapar de amarras/agarrões"
+          }
+        ],
+        "description": "<p>Você tem o corpo muito flexível, capaz de se dobrar, esticar e espremer de maneiras extremas. Você pode passar por aberturas como se tivesse apenas metade do seu tamanho, consegue escorregar para fora de grilhões e amarras com facilidade, pode se esticar e dobrar de modo a alcançar pontos de apoio difíceis numa escalada além de ser mais ágil quando corre e escapa de obstáculos, recebendo um bônus de +2 em testes de correr, escalar, se equilibrar e escapar de amarras e de tentativas de agarrões.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "flexivel"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.49d4e64473df4cc0"
+    },
+    {
+      "_id": "4650ca6c08c6b879",
+      "name": "Imobilizar",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "reacao",
+        "categoria": "tecnica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Se você for bem-sucedido em um ataque desarmado contra um alvo, além do dano normal do ataque você pode imediatamente realizar um teste para tentar Agarrar o alvo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imobilizar"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.4650ca6c08c6b879"
+    },
+    {
+      "_id": "88506ee51458d46a",
+      "name": "Hematófago",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você se alimenta de sangue e possui várias características que o ajudam a identificar e atacar suas presas. Você consegue detectar criaturas de sangue quente dentro de um alcance em metros igual à sua Determinação, e contra essas criaturas você tem um bônus de +2 em todos os seus ataques. Além disso, sua saliva possui substâncias anticoagulantes e anestésicas, e criaturas adormecidas não são despertadas quando você as morde. Finalmente, quando morde uma criatura, você recupera uma quantidade de Pontos de Mana igual ao dano que causar – se seus Pontos de Mana estiverem no máximo, você passa a recuperar Pontos de Vida ao invés disso, numa quantidade igual à metade do dano de sua mordida (arredondado para cima).</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "hematofago"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.88506ee51458d46a"
+    },
+    {
+      "_id": "9784cecc915a68b8",
+      "name": "Múltiplos Ataques",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Múltiplos Ataques</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "multiplos-ataques"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.9784cecc915a68b8"
+    },
+    {
+      "_id": "e2ede37c5ca51591",
+      "name": "Semiaquático",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Você pode respirar indefinidamente embaixo d’água, mas só consegue respirar na superfície durante uma quantidade de horas igual ao dobro de sua Força. Depois disso você começa a sufocar, perdendo 1 Ponto de Vida por minuto até poder ficar submerso por pelo menos um minuto. Além disso, você é sempre bem sucedido em testes de movimentação sob a água (ou recebe +1d6 caso precise fazer testes). No entanto, em terra seu deslocamento é reduzido à metade e você não pode correr nem realizar ataques de Investida. Sentidos Apurados Habilidade (Característica) – Suporte Descrição: Você possui sentidos treinados e extremamente apurados e aprendeu a confiar instintivamente no que eles captam. Você recebe +2 em todos os testes de para perceber, procurar, observar, ouvir ou usar seus cinco sentidos e também em testes de Iniciativa.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "semiaquatico"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.e2ede37c5ca51591"
+    },
+    {
+      "_id": "b53750d50a2a1395",
+      "name": "Ver o Invisível",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Codex Monstrorum, pág. 113",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Ver o Invisível</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "ver-o-invisivel"
+        }
+      },
+      "_key": "!actors.items!97d28c1e7a4fb98a.b53750d50a2a1395"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "polvo-vampiro",
+      "siteId": "polvo-vampiro",
+      "categoria": "Besta",
+      "subcategoria": "Verme",
+      "ameaca": 0,
+      "origem": "oficial-3e"
+    }
+  },
+  "_key": "!actors!97d28c1e7a4fb98a"
+}

@@ -1,0 +1,157 @@
+{
+  "_id": "826ea2bd68f7a67a",
+  "name": "Canidrako das Neves",
+  "type": "npc",
+  "img": "icons/creatures/reptiles/dragon-horned-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 6
+      },
+      "inteligencia": {
+        "value": 4
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Réptil)",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "tamanho": "Médio",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Tundras e Cordilheira dos Cristais",
+      "espolio": "Escamas Brancas de Gelo, Glândula de Frio",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 20",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Variante polar adaptada ao inverno eterno das montanhas de Tebryn, emboscando viajantes sob tempestades de neve.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -8,
+      "esquiva": 1,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +6"
+    },
+    "biography": "<p>Variante polar adaptada ao inverno eterno das montanhas de Tebryn, emboscando viajantes sob tempestades de neve.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Canidrako das Neves",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/creatures/reptiles/dragon-horned-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "7d32f3b29bec4b80",
+      "name": "Sopro Gélido 1",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 20",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Sopro Gélido 1</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "sopro-gelido-1"
+        }
+      },
+      "_key": "!actors.items!826ea2bd68f7a67a.7d32f3b29bec4b80"
+    },
+    {
+      "_id": "9357c45dcc38ad3a",
+      "name": "Imunidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 20",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!826ea2bd68f7a67a.9357c45dcc38ad3a"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "canidrako-das-neves",
+      "siteId": "canidrako-das-neves",
+      "categoria": "Besta",
+      "subcategoria": "Reptil",
+      "ameaca": 2,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!826ea2bd68f7a67a"
+}

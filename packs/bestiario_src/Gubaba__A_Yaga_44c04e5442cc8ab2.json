@@ -1,0 +1,221 @@
+{
+  "_id": "44c04e5442cc8ab2",
+  "name": "Gubaba, A Yaga",
+  "type": "npc",
+  "img": "icons/svg/bones.svg",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 2
+      },
+      "agilidade": {
+        "value": 3
+      },
+      "inteligencia": {
+        "value": 10
+      },
+      "vontade": {
+        "value": 4
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 80,
+        "max": 80
+      },
+      "mana": {
+        "value": 200,
+        "max": 200
+      }
+    },
+    "details": {
+      "tipo": "Morto-Vivo (Mamífero)",
+      "categoria": "MortoVivo",
+      "subcategoria": "Mamifero",
+      "tamanho": "Médio",
+      "nivel": 4,
+      "ameacaNaoInformada": false,
+      "rd": 2,
+      "esquivaVoo": 0,
+      "habitat": "Pântanos Proibidos e Cabanas Ambulantes",
+      "espolio": "Cajado de Ossos, Grimório Necromântico, Bolsa de Fetiches Malditos",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 75",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 2"
+      ],
+      "descricao": "A lendária bruxa Yaga dos pântanos sombrios de Cassiopéia, senhora de maldições e horrores sepulcrais.*\nPropriedades: RD 2",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -5,
+      "esquiva": 0,
+      "determinacao": 8
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 6,
+      "corrida": 24,
+      "iniciativa": "2d6 +3"
+    },
+    "biography": "<p>A lendária bruxa Yaga dos pântanos sombrios de Cassiopéia, senhora de maldições e horrores sepulcrais.*<br>Propriedades: RD 2</p>"
+  },
+  "prototypeToken": {
+    "name": "Gubaba, A Yaga",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 1,
+    "height": 1,
+    "texture": {
+      "src": "icons/svg/bones.svg"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "bee76518733929f1",
+      "name": "Erguer Mortos",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 75",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Erguer Mortos</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "erguer-mortos"
+        }
+      },
+      "_key": "!actors.items!44c04e5442cc8ab2.bee76518733929f1"
+    },
+    {
+      "_id": "3988d9d5f206363c",
+      "name": "Olhar da Peste",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 75",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Olhar da Peste</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "olhar-da-peste"
+        }
+      },
+      "_key": "!actors.items!44c04e5442cc8ab2.3988d9d5f206363c"
+    },
+    {
+      "_id": "8bed9fce12a7282e",
+      "name": "Pacto Macabro",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 75",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Pacto Macabro</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "pacto-macabro"
+        }
+      },
+      "_key": "!actors.items!44c04e5442cc8ab2.8bed9fce12a7282e"
+    },
+    {
+      "_id": "bd77fc699aca3d23",
+      "name": "Mente Protegida",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 75",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Mente Protegida</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "mente-protegida"
+        }
+      },
+      "_key": "!actors.items!44c04e5442cc8ab2.bd77fc699aca3d23"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "gubaba-a-yaga",
+      "siteId": "gubaba-a-yaga",
+      "categoria": "MortoVivo",
+      "subcategoria": "Mamifero",
+      "ameaca": 4,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!44c04e5442cc8ab2"
+}

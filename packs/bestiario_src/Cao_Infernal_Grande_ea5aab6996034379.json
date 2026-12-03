@@ -1,0 +1,259 @@
+{
+  "_id": "ea5aab6996034379",
+  "name": "Cão Infernal Grande",
+  "type": "npc",
+  "img": "icons/creatures/unholy/demon-fanged-horned-yellow.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 5
+      },
+      "agilidade": {
+        "value": 4
+      },
+      "inteligencia": {
+        "value": 2
+      },
+      "vontade": {
+        "value": 3
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 40,
+        "max": 40
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Demônio (Mamífero)",
+      "categoria": "Demonio",
+      "subcategoria": "Mamifero",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Planos Infernais, Ruínas Profanas e Cavernas Vulcânicas",
+      "espolio": "Couro Sulfúrico, Canino Infernal, Coração em Chamas",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 68–69",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "Mastim de ébano e fogo invocado dos abismos infernais por cultistas e sacerdotes profanos.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -7,
+      "esquiva": 1,
+      "determinacao": 4
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 7.5,
+      "corrida": 30,
+      "iniciativa": "2d6 +4"
+    },
+    "biography": "<p>Mastim de ébano e fogo invocado dos abismos infernais por cultistas e sacerdotes profanos.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Cão Infernal Grande",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/unholy/demon-fanged-horned-yellow.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "927e7041504c9a2f",
+      "name": "Mordida",
+      "type": "arma",
+      "img": "icons/svg/sword.svg",
+      "system": {
+        "dano": "10",
+        "tipoDano": [
+          "Perfuração",
+          "Fogo"
+        ],
+        "fn": 0,
+        "alcance": "CaC",
+        "propriedades": [
+          "+ 4/Fogo"
+        ],
+        "equipado": true,
+        "efeitos": [],
+        "peso": 0,
+        "quantidade": 1,
+        "custo": 0,
+        "description": "<p><strong>Mordida:</strong> Dano 10 (+ 4/Fogo). Teste de Ataque com +5. Efeito adicional: + 4/Fogo.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "cao-infernal-grande-atk-mordida-1",
+          "bonusAtaque": 5,
+          "ataqueNatural": true
+        }
+      },
+      "_key": "!actors.items!ea5aab6996034379.927e7041504c9a2f"
+    },
+    {
+      "_id": "8fe99d33e29c275a",
+      "name": "Sopro de Fogo 2",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 68–69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Sopro de Fogo 2</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "sopro-de-fogo-2"
+        }
+      },
+      "_key": "!actors.items!ea5aab6996034379.8fe99d33e29c275a"
+    },
+    {
+      "_id": "0e1d283cdd1e4dd6",
+      "name": "Faro",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 68–69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "testes de olfato e rastreio pelo cheiro"
+          }
+        ],
+        "description": "<p>Você possui um faro extremamente aguçado. Você rola +1d6 quando puder fazer testes que envolvam o faro, e pode perceber, detectar, rastrear e identificar pessoas e locais através dele. O Mestre pode realizar testes para ver se você consegue farejar mesmo quando você não estiver ativamente procurando odores específicos.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "faro"
+        }
+      },
+      "_key": "!actors.items!ea5aab6996034379.0e1d283cdd1e4dd6"
+    },
+    {
+      "_id": "d831153b105a4d62",
+      "name": "Imunidade a Fogo",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 68–69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Imunidade a Fogo</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "imunidade-a-fogo"
+        }
+      },
+      "_key": "!actors.items!ea5aab6996034379.d831153b105a4d62"
+    },
+    {
+      "_id": "c37b71afddba843d",
+      "name": "Vulnerabilidade a Frio",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 68–69",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Vulnerabilidade a Frio</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "vulnerabilidade-a-frio"
+        }
+      },
+      "_key": "!actors.items!ea5aab6996034379.c37b71afddba843d"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "cao-infernal-grande",
+      "siteId": "cao-infernal-grande",
+      "categoria": "Demonio",
+      "subcategoria": "Mamifero",
+      "ameaca": 2,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!ea5aab6996034379"
+}

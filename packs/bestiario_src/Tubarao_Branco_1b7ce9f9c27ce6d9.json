@@ -1,0 +1,195 @@
+{
+  "_id": "1b7ce9f9c27ce6d9",
+  "name": "Tubarão Branco",
+  "type": "npc",
+  "img": "icons/creatures/fish/deepsea-creature-glowing-blue.webp",
+  "system": {
+    "attributes": {
+      "forca": {
+        "value": 8
+      },
+      "agilidade": {
+        "value": 5
+      },
+      "inteligencia": {
+        "value": 3
+      },
+      "vontade": {
+        "value": 5
+      }
+    },
+    "resources": {
+      "vida": {
+        "value": 100,
+        "max": 100
+      },
+      "mana": {
+        "value": 30,
+        "max": 30
+      }
+    },
+    "details": {
+      "tipo": "Besta (Peixe)",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "tamanho": "Grande",
+      "nivel": 2,
+      "ameacaNaoInformada": false,
+      "rd": 1,
+      "esquivaVoo": 0,
+      "habitat": "Oceanos e Mares Abertos",
+      "espolio": "Dentes de Tubarão, Couro de Tubarão, Óleo de Fígado de Tubarão",
+      "fonte": "Monstrum Codex (2ª ed.), pág. 17",
+      "origem": "adaptado-2e",
+      "propriedades": [
+        "RD 1"
+      ],
+      "descricao": "O maior predador das águas salgadas de Cassiopéia, o terror dos marinheiros e náufragos.*\nPropriedades: RD 1",
+      "aflicoes": []
+    },
+    "defesasBonus": {
+      "bloqueio": -9,
+      "esquiva": 1,
+      "determinacao": 2
+    },
+    "movimentacaoOverride": {
+      "deslocamento": 9,
+      "corrida": 36,
+      "iniciativa": "2d6 +5"
+    },
+    "biography": "<p>O maior predador das águas salgadas de Cassiopéia, o terror dos marinheiros e náufragos.*<br>Propriedades: RD 1</p>"
+  },
+  "prototypeToken": {
+    "name": "Tubarão Branco",
+    "displayName": 20,
+    "actorLink": false,
+    "width": 2,
+    "height": 2,
+    "texture": {
+      "src": "icons/creatures/fish/deepsea-creature-glowing-blue.webp"
+    },
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "resources.vida"
+    },
+    "bar2": {
+      "attribute": "resources.mana"
+    }
+  },
+  "items": [
+    {
+      "_id": "c5e5e2f982fb0f4b",
+      "name": "Aquático",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Aquático</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "aquatico"
+        }
+      },
+      "_key": "!actors.items!1b7ce9f9c27ce6d9.c5e5e2f982fb0f4b"
+    },
+    {
+      "_id": "97ee3e658211f7a4",
+      "name": "Faro",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [
+          {
+            "tipo": "bonusDadoTeste",
+            "valor": 1,
+            "contexto": "testes de olfato e rastreio pelo cheiro"
+          }
+        ],
+        "description": "<p>Você possui um faro extremamente aguçado. Você rola +1d6 quando puder fazer testes que envolvam o faro, e pode perceber, detectar, rastrear e identificar pessoas e locais através dele. O Mestre pode realizar testes para ver se você consegue farejar mesmo quando você não estiver ativamente procurando odores específicos.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "faro"
+        }
+      },
+      "_key": "!actors.items!1b7ce9f9c27ce6d9.97ee3e658211f7a4"
+    },
+    {
+      "_id": "b553a0ce79e888ef",
+      "name": "Frenesi Sanguinário",
+      "type": "habilidade",
+      "img": "icons/svg/aura.svg",
+      "system": {
+        "tipo": "suporte",
+        "categoria": "caracteristica",
+        "custo": 0,
+        "custoVariavel": false,
+        "dificuldade": 0,
+        "dificuldadeTexto": "",
+        "requisitos": "",
+        "acesso": [],
+        "tipoAcesso": "Monstro",
+        "nivel": "Nv1",
+        "fonteLivro": "Monstrum Codex (2ª ed.), pág. 17",
+        "exclusivoCom": [],
+        "bonusAtributo": {
+          "atributo": "",
+          "valor": 0
+        },
+        "efeitos": [],
+        "description": "<p>Habilidade natural <strong>Frenesi Sanguinário</strong>.</p>"
+      },
+      "flags": {
+        "mighty-blade": {
+          "slug": "frenesi-sanguinario"
+        }
+      },
+      "_key": "!actors.items!1b7ce9f9c27ce6d9.b553a0ce79e888ef"
+    }
+  ],
+  "flags": {
+    "mighty-blade": {
+      "slug": "tubarao-branco",
+      "siteId": "tubarao-branco",
+      "categoria": "Besta",
+      "subcategoria": "Peixe",
+      "ameaca": 2,
+      "origem": "adaptado-2e"
+    }
+  },
+  "_key": "!actors!1b7ce9f9c27ce6d9"
+}

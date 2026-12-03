@@ -1,14 +1,17 @@
 # STATUS TÁTICO — mighty-blade-foundry-vtt
 
-- Data/Hora: 2026-11-22 — 23:45
-- Branch Ativa: main (0a604e2) — Fase 4 mergeada em 22/11
-- Agente Atual: Opus (Fase 6) / Antigravity (Windows)
+- Data/Hora: 2026-12-02 — 20:50
+- Branch Ativa: main — Bestiário & Monstros integrado (Obsidian + Site)
+- Agente Atual: Antigravity (Windows)
 
 ## Estado Atual
-- **883/883 testes passando** (`npm test`), com os novos 34 (contrato), 35 (ida e volta), 36 (paridade de números com as fixtures do site), 37 (ida e volta mexendo no Foundry, Lote 4.5) e 38 (condições no movimento e progressão no level-up).
+- **888/888 testes passando** (`npm test`), incluindo o novo Bloco 39 (`tests/39_bestiario_compendio.test.mjs`).
+- **Compêndio Bestiário & Monstros (`mighty-blade.bestiario`, tipo `Actor`):** 187 criaturas únicas (100% do cofre Obsidian + 4 exclusivas do site) empacotadas em LevelDB (`packs/bestiario`) e sincronizáveis via botão **Sincronizar Compêndios**.
+- **Schema & Ficha de NPC/Monstro:** `MightyBladeNpcData` e `actor-npc-sheet.hbs` enriquecidos com Tamanho, Ameaça, RD, Corrida, Esquiva em Voo, Habitat, Espólio, Fonte e ataques/habilidades embutidos; dropdown de criação de Ator localizado em `lang/en.json` (`Personagem (PJ)` / `Monstro / Criatura / NPC`).
 - **Fase 4 (ida e volta com o site):** mergeada na `main` local (`0a604e2`).
 - Packs limpos e sincronizados com LevelDB.
 
 ## Próximo Passo Imediato
+- Recarregar/abrir o mundo no Foundry VTT v14 para visualizar o compêndio **Bestiário & Monstros** na pasta **Mighty Blade**.
 - Push da `main` para origin/main após autorização do Bredo.
 - Fase 5 (uso em mesa) e Fase 6 (UX/UI da ficha).
